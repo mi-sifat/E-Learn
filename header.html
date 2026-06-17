@@ -1,0 +1,35 @@
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="Fab Logo.png" alt="FAB Logo" class="logo-img" />
+      <div class="logo-text">
+        <span class="logo-title">FAB Academy</span>
+        <span class="logo-subtitle">Freelancer Architects of Bangladesh</span>
+      </div>
+    </a>
+    <div class="nav-search" id="navSearch">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" placeholder="কোর্স খুঁজুন..." id="searchInput" onkeydown="if(event.key==='Enter'&&this.value.trim())window.open('https://edu.freelancerarchitectsbd.com/s/store/courses?query='+encodeURIComponent(this.value.trim()),'_blank')" />
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank" class="nav-link"><i class="fas fa-mobile-alt"></i> App</a></li>
+      <li><a href="certificate.html" class="nav-link"><i class="fas fa-certificate"></i> সার্টিফিকেট</a></li>
+      <li><a href="memberships.html" class="nav-link"><i class="fas fa-crown"></i> মেম্বারশিপ</a></li>
+      <li><a href="courses.html" class="nav-link courses-btn"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a></li>
+      <li><a href="javascript:void(0)" class="nav-btn btn-login" onclick="document.getElementById('loginModal').classList.add('active')">লগইন করুন</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank"><i class="fas fa-mobile-alt"></i> App</a>
+    <a href="certificate.html"><i class="fas fa-certificate"></i> সার্টিফিকেট</a>
+    <a href="memberships.html"><i class="fas fa-crown"></i> মেম্বারশিপ</a>
+    <a href="courses.html"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('loginModal').classList.add('active')"><i class="fas fa-sign-in-alt"></i> লগইন করুন</a>
+    <a href="index.html"><i class="fas fa-home"></i> হোমপেজ</a>
+  </div>
+</div>

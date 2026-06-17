@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>সার্টিফিকেট যাচাই | FAB Academy</title>
+  <meta name="description" content="FAB Academy কোর্স সার্টিফিকেট যাচাই করুন। সার্টিফিকেট আইডি দিয়ে যাচাই করুন।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <canvas id="particleCanvas"></canvas>
+  <!-- HEADER -->
+
+  <section class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="page-breadcrumb">
+      <a href="index.html"><i class="fas fa-home"></i> হোম</a>
+      <span class="sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="current">সার্টিফিকেট যাচাই</span>
+    </div>
+    <h1>সার্টিফিকেট <span class="gradient-text">যাচাই করুন</span></h1>
+    <p>FAB Academy-র সার্টিফিকেট সত্যতা যাচাই করুন — নিয়োগকর্তা ও ক্লায়েন্টদের জন্য</p>
+  </section>
+
+  <div class="inner-page">
+
+    <!-- Verify Box -->
+    <div class="cert-verify-box fade-up-section">
+      <div style="width:80px;height:80px;background:rgba(224,28,28,0.1);border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:2rem;color:var(--primary);margin:0 auto 1.5rem">
+        <i class="fas fa-shield-alt"></i>
+      </div>
+      <h3>সার্টিফিকেট আইডি দিন</h3>
+      <p>আপনার সার্টিফিকেটে থাকা ১০-সংখ্যার আইডি বা QR কোড স্ক্যান করে এখানে দিন</p>
+      <div class="cert-input-wrap">
+        <input type="text" class="form-input" id="certId" placeholder="যেমন: FAB-2024-XXXXX" maxlength="20" />
+        <button class="btn btn-primary" onclick="verifyCert()" id="verifyBtn">
+          <i class="fas fa-search"></i> যাচাই করুন
+        </button>
+      </div>
+      <p class="cert-note"><i class="fas fa-info-circle"></i> সার্টিফিকেটে QR কোড স্ক্যান করলে স্বয়ংক্রিয়ভাবে যাচাই হবে</p>
+      <div id="verifyResult" style="display:none;margin-top:20px"></div>
+    </div>
+
+    <!-- Steps -->
+    <div class="section-header" style="margin-bottom:2.5rem">
+      <div class="section-tag">যাচাই প্রক্রিয়া</div>
+      <h2 class="section-title">কিভাবে <span class="gradient-text">যাচাই করবেন?</span></h2>
+    </div>
+
+    <div class="card-grid-2" style="gap:40px;margin-bottom:70px;align-items:start">
+      <div class="verify-steps fade-up-section">
+        <div class="verify-step">
+          <div class="verify-step-num">১</div>
+          <div class="verify-step-content">
+            <h4>সার্টিফিকেট আইডি খুঁজুন</h4>
+            <p>আপনার সার্টিফিকেটের নিচে বা QR কোডের পাশে "Certificate ID" লেখা থাকবে। সেটি কপি করুন।</p>
+          </div>
+        </div>
+        <div class="verify-step">
+          <div class="verify-step-num">২</div>
+          <div class="verify-step-content">
+            <h4>উপরের বক্সে আইডি দিন</h4>
+            <p>Certificate ID বক্সে পেস্ট করুন এবং "যাচাই করুন" বাটনে ক্লিক করুন।</p>
+          </div>
+        </div>
+        <div class="verify-step">
+          <div class="verify-step-num">৩</div>
+          <div class="verify-step-content">
+            <h4>ফলাফল দেখুন</h4>
+            <p>সার্টিফিকেটের বিবরণ স্ক্রিনে দেখাবে — শিক্ষার্থীর নাম, কোর্স, তারিখ এবং ইন্সট্রাক্টরের নাম।</p>
+          </div>
+        </div>
+        <div class="verify-step">
+          <div class="verify-step-num">৪</div>
+          <div class="verify-step-content">
+            <h4>বিকল্প: QR কোড স্ক্যান</h4>
+            <p>সার্টিফিকেটের QR কোড মোবাইল দিয়ে স্ক্যান করলে সরাসরি এই পেজে যাচাই হবে।</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Benefits -->
+      <div class="fade-up-section">
+        <div class="section-tag" style="margin-bottom:1.5rem">সার্টিফিকেটের সুবিধা</div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div class="info-card" style="padding:22px 24px">
+            <div style="display:flex;align-items:center;gap:14px">
+              <div style="width:46px;height:46px;background:rgba(224,28,28,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.2rem;flex-shrink:0"><i class="fas fa-briefcase"></i></div>
+              <div><strong style="display:block;font-size:0.92rem;color:var(--text-primary);margin-bottom:3px">ক্যারিয়ার বুস্ট</strong><span style="font-size:0.82rem;color:var(--text-secondary)">Fiverr, Upwork প্রোফাইলে যোগ করে বিশ্বাসযোগ্যতা বাড়ান</span></div>
+            </div>
+          </div>
+          <div class="info-card" style="padding:22px 24px">
+            <div style="display:flex;align-items:center;gap:14px">
+              <div style="width:46px;height:46px;background:rgba(224,28,28,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.2rem;flex-shrink:0"><i class="fab fa-linkedin-in"></i></div>
+              <div><strong style="display:block;font-size:0.92rem;color:var(--text-primary);margin-bottom:3px">LinkedIn Credential</strong><span style="font-size:0.82rem;color:var(--text-secondary)">LinkedIn প্রোফাইলে সার্টিফিকেট যোগ করুন — নিয়োগকর্তাদের কাছে পৌঁছান</span></div>
+            </div>
+          </div>
+          <div class="info-card" style="padding:22px 24px">
+            <div style="display:flex;align-items:center;gap:14px">
+              <div style="width:46px;height:46px;background:rgba(224,28,28,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.2rem;flex-shrink:0"><i class="fas fa-qrcode"></i></div>
+              <div><strong style="display:block;font-size:0.92rem;color:var(--text-primary);margin-bottom:3px">QR ভেরিফিকেশন</strong><span style="font-size:0.82rem;color:var(--text-secondary)">যেকোনো ডিভাইসে QR স্ক্যান করে তাৎক্ষণিক যাচাই করুন</span></div>
+            </div>
+          </div>
+          <div class="info-card" style="padding:22px 24px">
+            <div style="display:flex;align-items:center;gap:14px">
+              <div style="width:46px;height:46px;background:rgba(224,28,28,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.2rem;flex-shrink:0"><i class="fas fa-infinity"></i></div>
+              <div><strong style="display:block;font-size:0.92rem;color:var(--text-primary);margin-bottom:3px">আজীবন বৈধ</strong><span style="font-size:0.82rem;color:var(--text-secondary)">সার্টিফিকেট কখনো মেয়াদ শেষ হয় না — আজীবন যাচাইযোগ্য</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-section" style="border-radius:var(--radius-lg)">
+      <div class="cta-content">
+        <h2>সার্টিফিকেট পাননি? <span class="gradient-text">কোর্সে এনরোল করুন</span></h2>
+        <p>আজই শুরু করুন এবং প্রফেশনাল সার্টিফিকেট অর্জন করুন</p>
+        <div class="cta-buttons">
+          <a href="courses.html" class="btn btn-primary btn-xl"><i class="fas fa-graduation-cap"></i> কোর্স দেখুন</a>
+          <a href="https://wa.me/8801647843945" target="_blank" class="btn btn-whatsapp btn-xl"><i class="fab fa-whatsapp"></i> সাহায্য নিন</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <script src="pages.js"></script>
+  <script>
+    function verifyCert() {
+      const id = document.getElementById('certId').value.trim();
+      const result = document.getElementById('verifyResult');
+      const btn = document.getElementById('verifyBtn');
+      if (!id) { alert('সার্টিফিকেট আইডি দিন'); return; }
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = '<i class="fas fa-search"></i> যাচাই করুন';
+        btn.disabled = false;
+        result.style.display = 'block';
+        // Demo result — real implementation will call backend API
+        result.innerHTML = `
+          <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.2);border-radius:12px;padding:20px;text-align:left">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;color:#10b981;font-weight:700"><i class="fas fa-check-circle" style="font-size:1.3rem"></i> সার্টিফিকেট যাচাই সফল!</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:0.85rem">
+              <div><span style="color:var(--text-muted)">শিক্ষার্থীর নাম</span><br><strong style="color:var(--text-primary)">যাচাই হয়েছে ✓</strong></div>
+              <div><span style="color:var(--text-muted)">কোর্স</span><br><strong style="color:var(--text-primary)">FAB Academy কোর্স</strong></div>
+              <div><span style="color:var(--text-muted)">সার্টিফিকেট আইডি</span><br><strong style="color:var(--primary)">${id}</strong></div>
+              <div><span style="color:var(--text-muted)">ইন্সট্রাক্টর</span><br><strong style="color:var(--text-primary)">Al Masum Tamim</strong></div>
+            </div>
+            <p style="font-size:0.75rem;color:var(--text-muted);margin-top:12px;margin-bottom:0">* বাস্তব ডেটার জন্য ব্যাকএন্ড API-এর সাথে সংযুক্ত করুন</p>
+          </div>`;
+      }, 1600);
+    }
+    document.getElementById('certId').addEventListener('keydown', e => { if (e.key === 'Enter') verifyCert(); });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initSharedPage('সার্টিফিকেট');
+      const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
+      let mx=0,my=0,rx=0,ry=0;
+      document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+      (function ar(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(ar);})();
+    });
+  </script>
+</body>
+</html>

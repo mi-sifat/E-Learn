@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mastering Revit: Complete BIM Solutions | FAB Academy</title>
+  <meta name="description" content="Revit BIM কোর্স — বাংলাদেশের সেরা Revit শিক্ষা। ৪৮+ ঘণ্টার কন্টেন্ট, লাইফটাইম অ্যাক্সেস, সার্টিফিকেট। Al Masum Tamim-এর নির্দেশনায় শিখুন।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="shared.css" />
+  <style>
+    /* ── Course Landing Specific ── */
+    .course-hero {
+      position: relative;
+      padding: calc(var(--navbar-h) + 40px) 24px 0;
+      overflow: hidden;
+      background: linear-gradient(160deg, rgba(224,28,28,0.10) 0%, rgba(10,10,20,0) 50%);
+    }
+    .course-hero::before {
+      content:'';position:absolute;inset:0;
+      background-image: linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);
+      background-size:50px 50px;
+      mask-image:radial-gradient(ellipse at top left,rgba(0,0,0,.5) 20%,transparent 70%);
+      pointer-events:none;
+    }
+    .course-hero-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 48px;
+      align-items: start;
+      padding-bottom: 60px;
+    }
+    .course-hero-left { }
+    .course-breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    .course-breadcrumb a { color: var(--text-muted); transition: color 0.3s; }
+    .course-breadcrumb a:hover { color: var(--primary); }
+    .course-breadcrumb .sep { color: var(--primary); font-size: 0.7rem; }
+    .course-hero-badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 1.2rem; }
+    .hero-badge-pill {
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+    .badge-bestseller { background: linear-gradient(135deg,#f59e0b,#d97706); color: #fff; }
+    .badge-category { background: rgba(224,28,28,0.12); border: 1px solid rgba(224,28,28,0.3); color: var(--primary); }
+    .course-hero h1 {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+    .course-hero-desc {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      max-width: 680px;
+    }
+    .course-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 1.5rem;
+      align-items: center;
+    }
+    .course-rating-stars { color: #f59e0b; font-size: 1rem; }
+    .course-rating-num { font-weight: 800; color: var(--text-primary); margin-left: 4px; }
+    .course-meta-chip {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .course-meta-chip i { color: var(--primary); }
+    .course-instructor-mini {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 2rem;
+    }
+    .inst-avatar-sm {
+      width: 44px; height: 44px;
+      background: rgba(224,28,28,0.12);
+      border: 2px solid rgba(224,28,28,0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .inst-info-sm small { color: var(--text-muted); font-size: 0.75rem; display: block; }
+    .inst-info-sm strong { color: var(--text-primary); font-size: 0.9rem; }
+
+    /* Sticky Purchase Card */
+    .purchase-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: sticky;
+      top: calc(var(--navbar-h) + 20px);
+    }
+    .purchase-thumbnail {
+      position: relative;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      background: rgba(224,28,28,0.1);
+    }
+    .purchase-thumbnail img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .purchase-thumbnail-fallback {
+      width: 100%; height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      color: var(--primary);
+      background: linear-gradient(135deg, rgba(224,28,28,0.08), rgba(10,10,20,0.9));
+    }
+    .play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.35);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .play-overlay:hover { background: rgba(0,0,0,0.5); }
+    .play-overlay-btn {
+      width: 60px; height: 60px;
+      background: rgba(224,28,28,0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+      transition: transform 0.3s;
+    }
+    .play-overlay:hover .play-overlay-btn { transform: scale(1.1); }
+    .purchase-body { padding: 24px; }
+    .purchase-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .purchase-price {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      letter-spacing: -0.03em;
+    }
+    .purchase-original {
+      font-size: 1rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+    .purchase-discount {
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(16,185,129,0.15);
+      color: #10b981;
+      border: 1px solid rgba(16,185,129,0.3);
+      border-radius: 50px;
+      padding: 3px 10px;
+    }
+    .purchase-timer {
+      font-size: 0.8rem;
+      color: #f59e0b;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .purchase-enroll-btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #e01c1c, #b01515);
+      color: white;
+      border: none;
+      border-radius: var(--radius);
+      font-family: var(--font-main);
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+      text-decoration: none;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 20px rgba(224,28,28,0.4);
+    }
+    .purchase-enroll-btn:hover {
+      box-shadow: 0 8px 30px rgba(224,28,28,0.6);
+      transform: translateY(-2px);
+    }
+    .purchase-whatsapp-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px;
+      background: rgba(37,211,102,0.1);
+      border: 1px solid rgba(37,211,102,0.3);
+      border-radius: var(--radius);
+      color: #25d366;
+      font-family: var(--font-main);
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+    .purchase-whatsapp-btn:hover { background: rgba(37,211,102,0.18); }
+    .purchase-includes {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+    .purchase-includes h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    .include-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+    .include-item i { color: #10b981; width: 16px; flex-shrink: 0; }
+    .refund-note {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    /* ── Course Content Body ── */
+    .course-body-layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 48px;
+      align-items: start;
+    }
+    .course-content-main { }
+
+    /* What you'll learn */
+    .learn-box {
+      background: rgba(224,28,28,0.04);
+      border: 1px solid rgba(224,28,28,0.15);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      margin-bottom: 40px;
+    }
+    .learn-box h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 20px; }
+    .learn-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+    }
+    .learn-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .learn-item i { color: #10b981; flex-shrink: 0; margin-top: 2px; }
+
+    /* Course Sections */
+    .section-block { margin-bottom: 40px; }
+    .section-block h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 20px; }
+    .curriculum-accordion { display: flex; flex-direction: column; gap: 8px; }
+    .curriculum-section {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.3s;
+    }
+    .curriculum-section.open { border-color: rgba(224,28,28,0.25); }
+    .curriculum-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.3s;
+    }
+    .curriculum-header:hover { background: rgba(255,255,255,0.03); }
+    .curriculum-header-left { display: flex; align-items: center; gap: 14px; }
+    .curr-icon {
+      width: 36px; height: 36px;
+      background: rgba(224,28,28,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+    .curr-title { font-size: 0.92rem; font-weight: 700; color: var(--text-primary); }
+    .curr-lesson-count { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+    .curr-toggle {
+      width: 30px; height: 30px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+    .curriculum-section.open .curr-toggle { background: rgba(224,28,28,0.1); color: var(--primary); transform: rotate(180deg); }
+    .curriculum-body { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1); }
+    .curriculum-section.open .curriculum-body { max-height: 2000px; }
+    .curriculum-lessons { padding: 0 20px 16px; border-top: 1px solid var(--border); }
+    .curriculum-lesson {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .curriculum-lesson:last-child { border-bottom: none; }
+    .curriculum-lesson i { color: var(--text-muted); width: 14px; flex-shrink: 0; }
+    .lesson-preview { margin-left: auto; font-size: 0.72rem; color: var(--primary); cursor: pointer; }
+
+    /* Instructor */
+    .instructor-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      margin-bottom: 40px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .instructor-avatar {
+      width: 90px; height: 90px;
+      background: rgba(224,28,28,0.1);
+      border: 3px solid rgba(224,28,28,0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+    .instructor-info h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 4px; }
+    .instructor-title { font-size: 0.82rem; color: var(--primary); margin-bottom: 12px; font-weight: 600; }
+    .instructor-stats { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 12px; }
+    .inst-stat { font-size: 0.82rem; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+    .inst-stat i { color: var(--primary); }
+    .instructor-bio { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.8; }
+
+    /* Requirements */
+    .requirements-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .requirements-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .requirements-list li::before {
+      content: '';
+      flex-shrink: 0;
+      width: 6px; height: 6px;
+      background: var(--primary);
+      border-radius: 50%;
+      margin-top: 9px;
+    }
+
+    /* FAQ */
+    .faq-section { margin-bottom: 40px; }
+    .faq-section h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 20px; }
+
+    /* Related Courses Sidebar */
+    .course-sidebar-sticky { position: sticky; top: calc(var(--navbar-h) + 20px); }
+    .related-courses-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-top: 24px;
+    }
+    .related-courses-card h4 { font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); margin-bottom: 16px; }
+    .related-course-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+    }
+    .related-course-item:last-child { border-bottom: none; }
+    .related-course-item:hover { opacity: 0.8; }
+    .rel-icon {
+      width: 40px; height: 40px;
+      background: rgba(224,28,28,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+    .rel-info { flex: 1; min-width: 0; }
+    .rel-title { font-size: 0.8rem; font-weight: 600; color: var(--text-primary); line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rel-price { font-size: 0.75rem; color: var(--primary); font-weight: 700; }
+
+    /* CTA Bottom */
+    .course-cta-bottom {
+      background: linear-gradient(135deg, rgba(224,28,28,0.08), rgba(255,107,53,0.04));
+      border: 1px solid rgba(224,28,28,0.15);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .course-cta-bottom h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 0.8rem; }
+    .course-cta-bottom p { color: var(--text-secondary); margin-bottom: 24px; }
+    .course-cta-bottom .cta-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .course-hero-inner, .course-body-layout { grid-template-columns: 1fr; }
+      .purchase-card { position: static; }
+      .course-sidebar-sticky { position: static; }
+    }
+    @media (max-width: 768px) {
+      .learn-grid { grid-template-columns: 1fr; }
+      .instructor-card { flex-direction: column; }
+      .course-cta-bottom { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <canvas id="particleCanvas"></canvas>
+  <!-- HEADER -->
+
+  <!-- ── HERO ── -->
+  <section class="course-hero">
+    <div class="course-hero-inner">
+      <!-- LEFT -->
+      <div class="course-hero-left">
+        <div class="course-breadcrumb">
+          <a href="index.html"><i class="fas fa-home"></i> হোম</a>
+          <span class="sep"><i class="fas fa-chevron-right"></i></span>
+          <a href="courses.html">সকল কোর্স</a>
+          <span class="sep"><i class="fas fa-chevron-right"></i></span>
+          <span style="color:var(--text-secondary)">Revit BIM</span>
+        </div>
+
+        <div class="course-hero-badges">
+          <span class="hero-badge-pill badge-bestseller"><i class="fas fa-fire"></i> বেস্টসেলার</span>
+          <span class="hero-badge-pill badge-category"><i class="fas fa-drafting-compass"></i> BIM / সফটওয়্যার</span>
+        </div>
+
+        <h1>Mastering Revit: <span class="gradient-text">Complete BIM Solutions</span></h1>
+
+        <p class="course-hero-desc">
+          Revit BIM-এর বেসিক থেকে অ্যাডভান্সড পর্যন্ত সম্পূর্ণ কোর্স। Architecture, Structure, MEP, Family Creation, Sheet Setup, Quantity Take-off — সবকিছু একসাথে শিখুন। বোনাসে Twinmotion রেন্ডারিং ফ্রি!
+        </p>
+
+        <div class="course-meta-row">
+          <div class="course-meta-chip">
+            <span class="course-rating-stars">★★★★★</span>
+            <span class="course-rating-num">5.0</span>
+            <span style="color:var(--text-muted);font-size:0.8rem">(১,২০০+ শিক্ষার্থী)</span>
+          </div>
+          <div class="course-meta-chip"><i class="fas fa-clock"></i> ৪৮+ ঘণ্টা</div>
+          <div class="course-meta-chip"><i class="fas fa-video"></i> ২৫০+ লেকচার</div>
+          <div class="course-meta-chip"><i class="fas fa-certificate"></i> সার্টিফিকেট</div>
+          <div class="course-meta-chip"><i class="fas fa-infinity"></i> লাইফটাইম অ্যাক্সেস</div>
+        </div>
+
+        <div class="course-instructor-mini">
+          <div class="inst-avatar-sm"><i class="fas fa-user-tie"></i></div>
+          <div class="inst-info-sm">
+            <small>ইন্সট্রাক্টর</small>
+            <strong>Al Masum Tamim</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT — Purchase Card -->
+      <div>
+        <div class="purchase-card">
+          <div class="purchase-thumbnail">
+            <img src="https://edu.freelancerarchitectsbd.com/uploads/section/section_images/1705247836_thumbnail_revit.jpg"
+                 alt="Mastering Revit Course"
+                 onerror="this.parentElement.innerHTML='<div class=\'purchase-thumbnail-fallback\'><i class=\'fas fa-drafting-compass\'></i></div>'">
+            <div class="play-overlay" onclick="window.open('https://edu.freelancerarchitectsbd.com/courses/Mastering-Revit-Complete-BIM-Solutions-65a42e54e4b0647aa608e110','_blank')">
+              <div class="play-overlay-btn"><i class="fas fa-play"></i></div>
+            </div>
+          </div>
+          <div class="purchase-body">
+            <div class="purchase-price-row">
+              <span class="purchase-price">৳৩,০০০</span>
+              <span class="purchase-original">৳৫,০০০</span>
+              <span class="purchase-discount">৪০% ছাড়</span>
+            </div>
+            <div class="purchase-timer">
+              <i class="fas fa-fire-alt"></i>
+              অফার শেষ হওয়ার আগেই নিন!
+            </div>
+            <a href="https://edu.freelancerarchitectsbd.com/courses/Mastering-Revit-Complete-BIM-Solutions-65a42e54e4b0647aa608e110"
+               target="_blank"
+               class="purchase-enroll-btn"
+               id="revit-enroll-btn">
+              <i class="fas fa-graduation-cap"></i> এখনই এনরোল করুন
+            </a>
+            <a href="https://wa.me/8801647843945?text=Revit%20BIM%20কোর্স%20সম্পর্কে%20জানতে%20চাই"
+               target="_blank"
+               class="purchase-whatsapp-btn">
+              <i class="fab fa-whatsapp"></i> WhatsApp-এ জিজ্ঞেস করুন
+            </a>
+            <div class="purchase-includes">
+              <h4>কোর্সে যা পাবেন</h4>
+              <div class="include-item"><i class="fas fa-check-circle"></i> ৪৮+ ঘণ্টা অন-ডিমান্ড ভিডিও</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> ২৫০+ লেকচার ও রিসোর্স</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> লাইফটাইম অ্যাক্সেস</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> মোবাইল ও PC-তে দেখুন</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> কমপ্লিশন সার্টিফিকেট</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> বোনাস: Twinmotion রেন্ডারিং</div>
+              <div class="include-item"><i class="fas fa-check-circle"></i> প্রাইভেট কমিউনিটি গ্রুপ</div>
+            </div>
+            <p class="refund-note"><i class="fas fa-shield-alt"></i> ২৪ ঘণ্টার মধ্যে রিফান্ড গ্যারান্টি</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BODY ── -->
+  <div class="course-body-layout">
+    <!-- MAIN CONTENT -->
+    <div class="course-content-main">
+
+      <!-- What You'll Learn -->
+      <div class="learn-box fade-up-section">
+        <h2><i class="fas fa-graduation-cap" style="color:var(--primary);margin-right:10px"></i> আপনি যা শিখবেন</h2>
+        <div class="learn-grid">
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Revit Architecture এর সম্পূর্ণ ওয়ার্কফ্লো</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Walls, Floors, Roofs, Doors & Windows</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Structural BIM মডেলিং</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> MEP (Mechanical, Electrical, Plumbing)</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Family Creation & Customization</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Sheet Setup ও Construction Documents</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Quantity Take-off ও Scheduling</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Twinmotion দিয়ে রিয়েলটাইম রেন্ডার</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Collaboration ও Worksharing</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> Revit → DWG/PDF এক্সপোর্ট</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> ফ্রিল্যান্সিং মার্কেটে Revit সার্ভিস</div>
+          <div class="learn-item"><i class="fas fa-check-circle"></i> রিয়েল-ওয়ার্ল্ড প্রজেক্ট প্র্যাকটিস</div>
+        </div>
+      </div>
+
+      <!-- Course Curriculum -->
+      <div class="section-block fade-up-section">
+        <h2><i class="fas fa-list-ul" style="color:var(--primary);margin-right:10px"></i> কোর্স কারিকুলাম</h2>
+        <p style="color:var(--text-muted);font-size:0.85rem;margin-bottom:20px">৪৮টি সেকশন • ২৫০+ লেকচার • ৪৮+ ঘণ্টা</p>
+
+        <div class="curriculum-accordion" id="curriculum">
+
+          <div class="curriculum-section">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon"><i class="fas fa-play-circle"></i></div>
+                <div>
+                  <div class="curr-title">Section 1: Introduction & Software Setup</div>
+                  <div class="curr-lesson-count">৩টি লেকচার</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> কোর্সের পরিচিতি ও ওভারভিউ</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Revit ইনস্টলেশন ও সেটআপ</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> UI ও ইন্টারফেস পরিচিতি</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-section">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon"><i class="fas fa-layer-group"></i></div>
+                <div>
+                  <div class="curr-title">Section 2-10: Revit Architecture (Beginner)</div>
+                  <div class="curr-lesson-count">৪০+ লেকচার</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Grid Lines ও Level Setup</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Walls — Basic ও Compound</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Doors ও Windows যোগ করা</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Floors ও Roofs মডেলিং</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Stairs ও Ramps</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Curtain Wall System</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Room ও Area Plans</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-section">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon"><i class="fas fa-cogs"></i></div>
+                <div>
+                  <div class="curr-title">Section 11-20: Revit Structure & MEP</div>
+                  <div class="curr-lesson-count">৩৫+ লেকচার</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Structural Columns ও Beams</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Structural Foundation</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> MEP — Duct ও Pipe Layout</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Electrical Lighting ও Power</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Plumbing Fixtures</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-section">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon"><i class="fas fa-file-alt"></i></div>
+                <div>
+                  <div class="curr-title">Section 21-35: Family, Documentation & Sheets</div>
+                  <div class="curr-lesson-count">৫০+ লেকচার</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Family Editor — বেসিক</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Custom Furniture Family তৈরি</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Floor Plan ও Section Views</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Elevation ও 3D Views</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Sheet Setup ও Title Block</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Quantity Take-off ও Schedule</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> PDF ও DWG Export</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-section">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon"><i class="fas fa-users"></i></div>
+                <div>
+                  <div class="curr-title">Section 36-43: Advanced BIM & Collaboration</div>
+                  <div class="curr-lesson-count">৩০+ লেকচার</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Worksharing ও Worksets</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Linked Models</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Clash Detection</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> BIM 360 পরিচিতি</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Revit → Freelancing ক্যারিয়ার</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-section" style="border-color:rgba(245,158,11,0.3)">
+            <div class="curriculum-header" onclick="toggleCurriculum(this)">
+              <div class="curriculum-header-left">
+                <div class="curr-icon" style="background:rgba(245,158,11,0.1);color:#f59e0b"><i class="fas fa-gift"></i></div>
+                <div>
+                  <div class="curr-title">Bonus: Twinmotion for Revit</div>
+                  <div class="curr-lesson-count">৫টি লেকচার — বোনাস</div>
+                </div>
+              </div>
+              <div class="curr-toggle"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="curriculum-body">
+              <div class="curriculum-lessons">
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Introduction to Twinmotion</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Revit ফাইল Sync করা</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Environments ও Materials</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Weather ও Lighting</div>
+                <div class="curriculum-lesson"><i class="fas fa-play-circle"></i> Output ও Export</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Requirements -->
+      <div class="section-block fade-up-section">
+        <h2><i class="fas fa-clipboard-list" style="color:var(--primary);margin-right:10px"></i> প্রয়োজনীয় যোগ্যতা</h2>
+        <ul class="requirements-list">
+          <li>Windows PC (Windows 10/11, ন্যূনতম 16GB RAM)</li>
+          <li>Autodesk Revit সফটওয়্যার (Student License বিনামূল্যে পাওয়া যায়)</li>
+          <li>আর্কিটেকচার বা ইঞ্জিনিয়ারিং সম্পর্কে বেসিক ধারণা থাকলে ভালো</li>
+          <li>কম্পিউটার চালানোর সাধারণ জ্ঞান</li>
+          <li>শেখার আগ্রহ এবং মনোযোগ দেওয়ার ইচ্ছা</li>
+        </ul>
+      </div>
+
+      <!-- Instructor -->
+      <div class="section-block fade-up-section">
+        <h2><i class="fas fa-chalkboard-teacher" style="color:var(--primary);margin-right:10px"></i> ইন্সট্রাক্টর পরিচিতি</h2>
+        <div class="instructor-card">
+          <div class="instructor-avatar"><i class="fas fa-user-tie"></i></div>
+          <div class="instructor-info">
+            <h3>Al Masum Tamim</h3>
+            <div class="instructor-title">Founder & Lead Instructor, FAB Academy | BIM Expert & Freelancer</div>
+            <div class="instructor-stats">
+              <div class="inst-stat"><i class="fas fa-star"></i> 5.0 রেটিং</div>
+              <div class="inst-stat"><i class="fas fa-users"></i> ১২,০০০+ শিক্ষার্থী</div>
+              <div class="inst-stat"><i class="fas fa-play-circle"></i> ১০+ কোর্স</div>
+              <div class="inst-stat"><i class="fas fa-briefcase"></i> ৮+ বছরের অভিজ্ঞতা</div>
+            </div>
+            <p class="instructor-bio">
+              Al Masum Tamim, Freelancer Architects of Bangladesh (FAB)-এর প্রতিষ্ঠাতা। তিনি একজন আন্তর্জাতিক ফ্রিল্যান্স আর্কিটেক্ট এবং BIM বিশেষজ্ঞ। Upwork, Fiverr এবং আন্তর্জাতিক প্ল্যাটফর্মে কাজ করার অভিজ্ঞতা থেকে শিক্ষার্থীদের বাস্তব জ্ঞান দেন। তার তত্ত্বাবধানে ১২,০০০+ শিক্ষার্থী সফল ফ্রিল্যান্সার হয়েছেন।
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQs -->
+      <div class="faq-section fade-up-section">
+        <h2><i class="fas fa-question-circle" style="color:var(--primary);margin-right:10px"></i> সাধারণ প্রশ্নোত্তর</h2>
+        <div class="accordion">
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="accordion-num">০১</span>
+              <span class="accordion-q">কোর্সটি কি বাংলায়?</span>
+              <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-content">হ্যাঁ, কোর্সটি সম্পূর্ণ বাংলায় পরিচালিত। সহজ ও বোধগম্য বাংলায় ব্যাখ্যা করা হয়েছে।</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="accordion-num">০২</span>
+              <span class="accordion-q">Revit সফটওয়্যার কি ফ্রিতে পাওয়া যায়?</span>
+              <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-content">হ্যাঁ! Autodesk ১ বছরের Student License বিনামূল্যে দেয়। আপনার শিক্ষার্থী আইডি দিয়ে autodesk.com/education থেকে নিতে পারবেন।</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="accordion-num">০৩</span>
+              <span class="accordion-q">কোর্সে কি লাইভ ক্লাস আছে?</span>
+              <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-content">কোর্সটি মূলত রেকর্ডেড। তবে নিয়মিত লাইভ Q&A সেশন এবং কমিউনিটি সাপোর্ট পাবেন।</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="accordion-num">০৪</span>
+              <span class="accordion-q">এনরোল করলে কতদিন দেখতে পারব?</span>
+              <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-content">লাইফটাইম অ্যাক্সেস। একবার কিনলে সারাজীবন দেখতে পারবেন এবং ভবিষ্যতে যোগ হওয়া নতুন কন্টেন্টও পাবেন।</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="accordion-num">০৫</span>
+              <span class="accordion-q">পেমেন্ট কিভাবে করব?</span>
+              <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-content">বিকাশ, নগদ, রকেট, ক্রেডিট/ডেবিট কার্ড — সব উপায়ে পেমেন্ট করতে পারবেন। ইএমআই সুবিধাও পাবেন।</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="course-cta-bottom fade-up-section">
+        <h2>আজই শুরু করুন আপনার <span class="gradient-text">BIM যাত্রা</span></h2>
+        <p>১,২০০+ শিক্ষার্থীর সাথে যোগ দিন এবং আন্তর্জাতিক ক্যারিয়ার গড়ুন</p>
+        <div class="cta-buttons">
+          <a href="https://edu.freelancerarchitectsbd.com/courses/Mastering-Revit-Complete-BIM-Solutions-65a42e54e4b0647aa608e110"
+             target="_blank"
+             class="btn btn-primary btn-xl">
+            <i class="fas fa-graduation-cap"></i> এখনই এনরোল করুন — ৳৩,০০০
+          </a>
+          <a href="https://wa.me/8801647843945" target="_blank" class="btn btn-whatsapp btn-xl">
+            <i class="fab fa-whatsapp"></i> WhatsApp করুন
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /main -->
+
+    <!-- SIDEBAR (sticky on desktop) -->
+    <div class="course-sidebar-sticky">
+      <!-- Purchase Card on scroll (hidden on desktop since shown in hero) -->
+
+      <!-- Related Courses -->
+      <div class="related-courses-card fade-up-section">
+        <h4>অন্যান্য কোর্সসমূহ</h4>
+        <a href="course-autocad.html" class="related-course-item">
+          <div class="rel-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <div class="rel-info">
+            <div class="rel-title">AutoCAD 2D & 3D Drafting</div>
+            <div class="rel-price">৳২,০০০</div>
+          </div>
+        </a>
+        <a href="course-sketchup.html" class="related-course-item">
+          <div class="rel-icon"><i class="fas fa-cube"></i></div>
+          <div class="rel-info">
+            <div class="rel-title">SketchUp 3D Modeling</div>
+            <div class="rel-price">৳২,৫০০</div>
+          </div>
+        </a>
+        <a href="course-3dsmax.html" class="related-course-item">
+          <div class="rel-icon"><i class="fas fa-boxes"></i></div>
+          <div class="rel-info">
+            <div class="rel-title">3ds Max with V-Ray Rendering</div>
+            <div class="rel-price">৳৩,৫০০</div>
+          </div>
+        </a>
+        <a href="course-d5render.html" class="related-course-item">
+          <div class="rel-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="rel-info">
+            <div class="rel-title">D5 Architectural Rendering</div>
+            <div class="rel-price">৳২,০০০</div>
+          </div>
+        </a>
+        <a href="course-mentorship.html" class="related-course-item">
+          <div class="rel-icon"><i class="fas fa-rocket"></i></div>
+          <div class="rel-info">
+            <div class="rel-title">Freelance Mentorship Program</div>
+            <div class="rel-price">৳৫,০০০</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div><!-- /body layout -->
+
+  <!-- FOOTER -->
+  <script src="pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initSharedPage('সকল কোর্স');
+      initAccordion();
+
+      const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
+      if (dot && ring) {
+        let mx=0,my=0,rx=0,ry=0;
+        document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+        (function ar(){ rx+=(mx-rx)*0.12; ry+=(my-ry)*0.12; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(ar); })();
+      }
+    });
+
+    function toggleCurriculum(header) {
+      const section = header.closest('.curriculum-section');
+      const isOpen = section.classList.contains('open');
+      document.querySelectorAll('.curriculum-section.open').forEach(s => s.classList.remove('open'));
+      if (!isOpen) section.classList.add('open');
+    }
+  </script>
+</body>
+</html>

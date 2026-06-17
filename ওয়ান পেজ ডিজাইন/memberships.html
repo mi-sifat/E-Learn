@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>মেম্বারশিপ প্ল্যান | FAB Academy</title>
+  <meta name="description" content="FAB Academy মেম্বারশিপ প্ল্যান — Basic, Pro ও Elite। সব কোর্সে আনলিমিটেড অ্যাক্সেস পান।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <style>
+    .comparison-table { width:100%; border-collapse:collapse; margin:2rem 0; }
+    .comparison-table th, .comparison-table td { padding:14px 18px; text-align:left; border-bottom:1px solid var(--border); font-size:0.87rem; }
+    .comparison-table th { background:rgba(255,255,255,0.03); font-weight:700; color:var(--text-primary); font-size:0.82rem; text-transform:uppercase; letter-spacing:0.05em; }
+    .comparison-table th:not(:first-child) { text-align:center; }
+    .comparison-table td:not(:first-child) { text-align:center; }
+    .comparison-table td:first-child { color:var(--text-secondary); }
+    .comparison-table tr:hover td { background:rgba(255,255,255,0.02); }
+    .check-yes { color:#10b981; font-size:1rem; }
+    .check-no { color:var(--border); font-size:1rem; }
+    .check-partial { color:var(--accent); font-size:0.8rem; font-weight:600; }
+    .col-featured { background:rgba(224,28,28,0.04); }
+    .billing-toggle { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:40px; }
+    .billing-label { font-size:0.88rem; color:var(--text-secondary); font-weight:600; }
+    .billing-label.active { color:var(--text-primary); }
+    .toggle-switch { width:50px; height:26px; background:rgba(224,28,28,0.2); border-radius:13px; cursor:pointer; position:relative; border:1px solid rgba(224,28,28,0.3); transition:var(--transition); }
+    .toggle-switch.on { background:rgba(224,28,28,0.3); }
+    .toggle-switch::after { content:''; position:absolute; top:3px; left:3px; width:18px; height:18px; background:white; border-radius:50%; transition:var(--transition); }
+    .toggle-switch.on::after { left:25px; background:var(--primary); }
+    .save-badge { display:inline-block; padding:3px 10px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.2); border-radius:50px; font-size:0.72rem; font-weight:700; color:#10b981; letter-spacing:0.05em; }
+  </style>
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <canvas id="particleCanvas"></canvas>
+  <nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/assets/Fab Logo.png" alt="FAB Logo" class="logo-img" />
+      <div class="logo-text">
+        <span class="logo-title">FAB Academy</span>
+        <span class="logo-subtitle">Freelancer Architects of Bangladesh</span>
+      </div>
+    </a>
+    <div class="nav-search" id="navSearch">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" placeholder="কোর্স খুঁজুন..." id="searchInput" onkeydown="if(event.key==='Enter'&&this.value.trim())window.open('https://edu.freelancerarchitectsbd.com/s/store/courses?query='+encodeURIComponent(this.value.trim()),'_blank')" />
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank" class="nav-link"><i class="fas fa-mobile-alt"></i> App</a></li>
+      <li><a href="certificate.html" class="nav-link"><i class="fas fa-certificate"></i> সার্টিফিকেট</a></li>
+      <li><a href="memberships.html" class="nav-link"><i class="fas fa-crown"></i> মেম্বারশিপ</a></li>
+      <li><a href="courses.html" class="nav-link courses-btn"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a></li>
+      <li><a href="javascript:void(0)" class="nav-btn btn-login" onclick="document.getElementById('loginModal').classList.add('active')">লগইন করুন</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank"><i class="fas fa-mobile-alt"></i> App</a>
+    <a href="certificate.html"><i class="fas fa-certificate"></i> সার্টিফিকেট</a>
+    <a href="memberships.html"><i class="fas fa-crown"></i> মেম্বারশিপ</a>
+    <a href="courses.html"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('loginModal').classList.add('active')"><i class="fas fa-sign-in-alt"></i> লগইন করুন</a>
+    <a href="index.html"><i class="fas fa-home"></i> হোমপেজ</a>
+  </div>
+</div>
+
+
+  <section class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="page-breadcrumb">
+      <a href="index.html"><i class="fas fa-home"></i> হোম</a>
+      <span class="sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="current">মেম্বারশিপ</span>
+    </div>
+    <h1>মেম্বারশিপ <span class="gradient-text">প্ল্যান</span></h1>
+    <p>আপনার লক্ষ্য অনুযায়ী সঠিক প্ল্যান বেছে নিন — সব কোর্সে আনলিমিটেড অ্যাক্সেস পান</p>
+  </section>
+
+  <div class="inner-page-wide">
+
+    <!-- Billing Toggle -->
+    <div class="billing-toggle">
+      <span class="billing-label active" id="monthlyLabel">মাসিক</span>
+      <div class="toggle-switch" id="billingToggle" onclick="toggleBilling()"></div>
+      <span class="billing-label" id="yearlyLabel">বার্ষিক <span class="save-badge">৩০% সাশ্রয়</span></span>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="card-grid-3" style="margin-bottom:60px;align-items:start">
+
+      <!-- Basic -->
+      <div class="pricing-card fade-up-section">
+        <div class="pricing-name"><i class="fas fa-seedling"></i> BASIC</div>
+        <div class="pricing-price" id="basicPrice"><span>৳</span>৯৯৯</div>
+        <div class="pricing-period" id="basicPeriod">প্রতি মাস</div>
+        <div class="pricing-desc">শুরু করার জন্য সেরা পছন্দ। বেসিক কোর্সগুলোতে অ্যাক্সেস পান।</div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check-circle"></i> ৩টি কোর্সে অ্যাক্সেস</li>
+          <li><i class="fas fa-check-circle"></i> HD ভিডিও কোয়ালিটি</li>
+          <li><i class="fas fa-check-circle"></i> সার্টিফিকেট</li>
+          <li><i class="fas fa-check-circle"></i> Community অ্যাক্সেস</li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> Mentorship সেশন</li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> 1-on-1 সাপোর্ট</li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> অফলাইন ডাউনলোড</li>
+        </ul>
+        <button class="pricing-btn pricing-btn-outline" onclick="document.getElementById('loginModal').classList.add('active')">এখনই শুরু করুন</button>
+      </div>
+
+      <!-- Pro (Featured) -->
+      <div class="pricing-card featured fade-up-section">
+        <div class="pricing-badge">✨ সবচেয়ে জনপ্রিয়</div>
+        <div class="pricing-name"><i class="fas fa-rocket"></i> PRO</div>
+        <div class="pricing-price" id="proPrice"><span>৳</span>১,৯৯৯</div>
+        <div class="pricing-period" id="proPeriod">প্রতি মাস</div>
+        <div class="pricing-desc">সিরিয়াস শিক্ষার্থীদের জন্য — সব কোর্সে আনলিমিটেড অ্যাক্সেস।</div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check-circle"></i> সব কোর্সে আনলিমিটেড অ্যাক্সেস</li>
+          <li><i class="fas fa-check-circle"></i> 4K ভিডিও কোয়ালিটি</li>
+          <li><i class="fas fa-check-circle"></i> সার্টিফিকেট</li>
+          <li><i class="fas fa-check-circle"></i> Priority Community সাপোর্ট</li>
+          <li><i class="fas fa-check-circle"></i> মাসিক ২টি Mentorship সেশন</li>
+          <li><i class="fas fa-check-circle"></i> অফলাইন ডাউনলোড</li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> ডেডিকেটেড মেন্টর</li>
+        </ul>
+        <button class="pricing-btn pricing-btn-primary" onclick="document.getElementById('loginModal').classList.add('active')"><i class="fas fa-crown"></i> Pro-তে আপগ্রেড করুন</button>
+      </div>
+
+      <!-- Elite -->
+      <div class="pricing-card fade-up-section">
+        <div class="pricing-name"><i class="fas fa-crown"></i> ELITE</div>
+        <div class="pricing-price" id="elitePrice"><span>৳</span>৩,৯৯৯</div>
+        <div class="pricing-period" id="elitePeriod">প্রতি মাস</div>
+        <div class="pricing-desc">পেশাদারদের জন্য — ডেডিকেটেড মেন্টর এবং সর্বোচ্চ সুবিধা।</div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check-circle"></i> সব কোর্সে আনলিমিটেড অ্যাক্সেস</li>
+          <li><i class="fas fa-check-circle"></i> 4K ভিডিও + সব রিসোর্স</li>
+          <li><i class="fas fa-check-circle"></i> সার্টিফিকেট + Badge</li>
+          <li><i class="fas fa-check-circle"></i> VIP Community</li>
+          <li><i class="fas fa-check-circle"></i> সাপ্তাহিক Mentorship সেশন</li>
+          <li><i class="fas fa-check-circle"></i> অফলাইন ডাউনলোড</li>
+          <li><i class="fas fa-check-circle"></i> ডেডিকেটেড মেন্টর</li>
+        </ul>
+        <button class="pricing-btn pricing-btn-outline" onclick="document.getElementById('loginModal').classList.add('active')">Elite বেছে নিন</button>
+      </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="section-header" style="margin-bottom:2rem">
+      <div class="section-tag">তুলনামূলক বিশ্লেষণ</div>
+      <h2 class="section-title">ফিচার <span class="gradient-text">তুলনা</span></h2>
+    </div>
+    <div class="info-card" style="padding:0;overflow:hidden;margin-bottom:60px">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>ফিচার</th>
+            <th>Basic</th>
+            <th class="col-featured">Pro ⭐</th>
+            <th>Elite</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>কোর্স অ্যাক্সেস</td><td>৩টি</td><td class="col-featured">সব</td><td>সব</td></tr>
+          <tr><td>ভিডিও কোয়ালিটি</td><td>HD</td><td class="col-featured">4K</td><td>4K + Download</td></tr>
+          <tr><td>সার্টিফিকেট</td><td><i class="fas fa-check check-yes"></i></td><td class="col-featured"><i class="fas fa-check check-yes"></i></td><td><i class="fas fa-check check-yes"></i></td></tr>
+          <tr><td>Community অ্যাক্সেস</td><td>Basic</td><td class="col-featured">Priority</td><td>VIP</td></tr>
+          <tr><td>Mentorship সেশন/মাস</td><td><i class="fas fa-times check-no"></i></td><td class="col-featured"><span class="check-partial">২টি</span></td><td><span class="check-partial">৪টি+</span></td></tr>
+          <tr><td>1-on-1 সাপোর্ট</td><td><i class="fas fa-times check-no"></i></td><td class="col-featured"><i class="fas fa-times check-no"></i></td><td><i class="fas fa-check check-yes"></i></td></tr>
+          <tr><td>ডেডিকেটেড মেন্টর</td><td><i class="fas fa-times check-no"></i></td><td class="col-featured"><i class="fas fa-times check-no"></i></td><td><i class="fas fa-check check-yes"></i></td></tr>
+          <tr><td>অফলাইন ডাউনলোড</td><td><i class="fas fa-times check-no"></i></td><td class="col-featured"><i class="fas fa-check check-yes"></i></td><td><i class="fas fa-check check-yes"></i></td></tr>
+          <tr><td>Job Placement সাপোর্ট</td><td><i class="fas fa-times check-no"></i></td><td class="col-featured"><i class="fas fa-times check-no"></i></td><td><i class="fas fa-check check-yes"></i></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FAQ for Membership -->
+    <div class="section-header" style="margin-bottom:2rem">
+      <div class="section-tag">প্রশ্নোত্তর</div>
+      <h2 class="section-title">মেম্বারশিপ <span class="gradient-text">প্রশ্নোত্তর</span></h2>
+    </div>
+    <div class="accordion" style="margin-bottom:60px">
+      <div class="accordion-item fade-up-section"><div class="accordion-header"><span class="accordion-num">০১</span><span class="accordion-q">মেম্বারশিপ বাতিল করা যাবে কি?</span><div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></div><div class="accordion-body"><div class="accordion-content">হ্যাঁ। যেকোনো সময় মেম্বারশিপ বাতিল করা যাবে। বাতিল করলে পরবর্তী বিলিং সাইকেলে চার্জ হবে না। বর্তমান পিরিয়ড শেষ পর্যন্ত অ্যাক্সেস থাকবে।</div></div></div>
+      <div class="accordion-item fade-up-section"><div class="accordion-header"><span class="accordion-num">০২</span><span class="accordion-q">মেম্বারশিপে কি নতুন কোর্স স্বয়ংক্রিয়ভাবে যোগ হয়?</span><div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></div><div class="accordion-body"><div class="accordion-content">Pro ও Elite প্ল্যানে নতুন কোর্স যোগ হলে স্বয়ংক্রিয়ভাবে অ্যাক্সেস পাবেন। কোনো অতিরিক্ত চার্জ নেই।</div></div></div>
+      <div class="accordion-item fade-up-section"><div class="accordion-header"><span class="accordion-num">০৩</span><span class="accordion-q">একসাথে কতজন একটি মেম্বারশিপ ব্যবহার করতে পারবে?</span><div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></div><div class="accordion-body"><div class="accordion-content">প্রতিটি মেম্বারশিপ একটি অ্যাকাউন্টের জন্য। একসাথে একাধিক ব্যক্তির জন্য ব্যবহার করা যাবে না। দলের জন্য গ্রুপ প্ল্যানের বিষয়ে আমাদের সাথে যোগাযোগ করুন।</div></div></div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-section" style="border-radius:var(--radius-lg)">
+      <div class="cta-content">
+        <h2>নিশ্চিত নন? <span class="gradient-text">বিনামূল্যে ট্রায়াল করুন</span></h2>
+        <p>আমাদের ফ্রি কোর্স দিয়ে শুরু করুন — তারপর সিদ্ধান্ত নিন</p>
+        <div class="cta-buttons">
+          <a href="javascript:void(0)" onclick="document.getElementById('loginModal').classList.add('active')" class="btn btn-primary btn-xl"><i class="fas fa-crown"></i> মেম্বার হোন</a>
+          <a href="https://wa.me/8801647843945" target="_blank" class="btn btn-whatsapp btn-xl"><i class="fab fa-whatsapp"></i> পরামর্শ নিন</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="assets/assets/Fab Logo.png" alt="FAB Logo" />
+        <div>
+          <strong>FAB Academy</strong>
+          <span>Freelancer Architects of Bangladesh</span>
+        </div>
+      </div>
+      <p class="footer-tagline">কাজ শিখা থেকে শুরু করে সফল ফ্রিল্যান্সার — FAB Academy আপনার পথপ্রদর্শক।</p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/freelancerarchtsbd/" target="_blank" aria-label="Facebook" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@fab_academy/videos" target="_blank" aria-label="YouTube" class="social-btn"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.linkedin.com/company/freelancer-architects-of-bangladesh/" target="_blank" aria-label="LinkedIn" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://t.me/+yGIZ0se1q_o4Y2M1" target="_blank" aria-label="Telegram" class="social-btn"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank" aria-label="App" class="social-btn"><i class="fab fa-google-play"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links-group">
+      <h4>কোর্সসমূহ</h4>
+      <ul>
+        <li><a href="course-revit.html">Mastering Revit BIM</a></li>
+        <li><a href="course-autocad.html">AutoCAD 2D & 3D</a></li>
+        <li><a href="course-sketchup.html">SketchUp 3D Modeling</a></li>
+        <li><a href="course-3dsmax.html">3ds Max & V-Ray</a></li>
+        <li><a href="course-d5render.html">D5 Render</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links-group">
+      <h4>सहायता</h4>
+      <ul>
+        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+        <li><a href="faq.html">প্রশ্নোত্তর (FAQ)</a></li>
+        <li><a href="contact.html">যোগাযোগ করুন</a></li>
+        <li><a href="certificate.html">সার্টিফিকেট যাচাই</a></li>
+        <li><a href="memberships.html">মেম্বারশিপ প্ল্যান</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links-group">
+      <h4>নীতিমালা</h4>
+      <ul>
+        <li><a href="terms.html">ব্যবহারের শর্তাবলী</a></li>
+        <li><a href="privacy.html">গোপনীয়তা নীতি</a></li>
+        <li><a href="refund.html">রিফান্ড নীতি</a></li>
+      </ul>
+      <h4 style="margin-top:2rem;">যোগাযোগ</h4>
+      <ul>
+        <li><i class="fas fa-phone" style="color:var(--primary);margin-right:8px"></i>01647-843945</li>
+        <li><i class="fas fa-phone" style="color:var(--primary);margin-right:8px"></i>01753-414081</li>
+        <li><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i>edu@freelancerarchitectsbd.com</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2024 Freelancer Architects of Bangladesh (FAB Academy). All Rights Reserved.</p>
+    <p>Designed with <i class="fas fa-heart" style="color:#e74c3c"></i> for Architects of Bangladesh</p>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOATING BTN ============ -->
+<a href="https://wa.me/8801647843945" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp Support">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tooltip">WhatsApp সাপোর্ট</span>
+</a>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- Login Modal Placeholder -->
+<div class="modal-overlay" id="loginModal" onclick="if(event.target===this)this.classList.remove('active')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="document.getElementById('loginModal').classList.remove('active')"><i class="fas fa-times"></i></button>
+    <h3>FAB Academy-তে লগইন করুন</h3>
+    <p>সম্পূর্ণ লগইন ফিচারের জন্য অফিশিয়াল প্ল্যাটফর্মে যান</p>
+    <a href="https://edu.freelancerarchitectsbd.com/" target="_blank" class="btn btn-primary btn-full">অফিশিয়াল সাইটে যান <i class="fas fa-external-link-alt"></i></a>
+  </div>
+</div>
+
+  <script src="js/pages.js"></script>
+  <script>
+    let isYearly = false;
+    const prices = { basic: [999,699], pro: [1999,1399], elite: [3999,2799] };
+    function toggleBilling() {
+      isYearly = !isYearly;
+      document.getElementById('billingToggle').classList.toggle('on', isYearly);
+      document.getElementById('monthlyLabel').classList.toggle('active', !isYearly);
+      document.getElementById('yearlyLabel').classList.toggle('active', isYearly);
+      const i = isYearly ? 1 : 0;
+      document.getElementById('basicPrice').innerHTML = `<span>৳</span>${prices.basic[i].toLocaleString('bn-BD')}`;
+      document.getElementById('proPrice').innerHTML = `<span>৳</span>${prices.pro[i].toLocaleString('bn-BD')}`;
+      document.getElementById('elitePrice').innerHTML = `<span>৳</span>${prices.elite[i].toLocaleString('bn-BD')}`;
+      const period = isYearly ? 'প্রতি মাস (বার্ষিক)' : 'প্রতি মাস';
+      ['basicPeriod','proPeriod','elitePeriod'].forEach(id => document.getElementById(id).textContent = period);
+    }
+    document.addEventListener('DOMContentLoaded', () => {
+      initSharedPage('মেম্বারশিপ');
+      initAccordion();
+      const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
+      let mx=0,my=0,rx=0,ry=0;
+      document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+      (function ar(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(ar);})();
+    });
+  </script>
+</body>
+</html>

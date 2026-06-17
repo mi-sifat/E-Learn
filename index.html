@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAB Academy | Freelancer Architects of Bangladesh</title>
+  <meta name="description" content="বাংলাদেশের সেরা আর্কিটেকচার ই-লার্নিং প্ল্যাটফর্ম। Revit, AutoCAD, SketchUp, 3ds Max, D5 Render এবং ফ্রিল্যান্সিং কোর্স শিখুন। ১২,০০০+ শিক্ষার্থী।" />
+  <meta name="keywords" content="FAB Academy, Freelancer Architects Bangladesh, Revit course, AutoCAD, SketchUp, 3ds Max, architecture course Bangladesh" />
+  <meta property="og:title" content="FAB Academy | Freelancer Architects of Bangladesh" />
+  <meta property="og:description" content="বাংলাদেশের সেরা আর্কিটেকচার ই-লার্নিং প্ল্যাটফর্ম" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Cursor Follower -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Particles Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="Fab Logo.png" alt="FAB Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-title">FAB Academy</span>
+          <span class="logo-subtitle">Freelancer Architects of Bangladesh</span>
+        </div>
+      </a>
+
+      <div class="nav-search" id="navSearch">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" placeholder="কোর্স খুঁজুন..." id="searchInput" />
+        <div class="search-dropdown" id="searchDropdown"></div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank" class="nav-link"><i class="fas fa-mobile-alt"></i> App</a></li>
+        <li><a href="certificate.html" class="nav-link"><i class="fas fa-certificate"></i> সার্টিফিকেট</a></li>
+        <li><a href="memberships.html" class="nav-link"><i class="fas fa-crown"></i> মেম্বারশিপ</a></li>
+        <li><a href="courses.html" class="nav-link courses-btn"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a></li>
+        <li><a href="javascript:void(0)" class="nav-btn btn-login" onclick="document.getElementById('loginModal').classList.add('active')">লগইন করুন</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank"><i class="fas fa-mobile-alt"></i> App ডাউনলোড</a>
+      <a href="certificate.html"><i class="fas fa-certificate"></i> সার্টিফিকেট যাচাই</a>
+      <a href="memberships.html"><i class="fas fa-crown"></i> মেম্বারশিপ</a>
+      <a href="courses.html"><i class="fas fa-graduation-cap"></i> সকল কোর্স</a>
+      <a href="javascript:void(0)" onclick="document.getElementById('loginModal').classList.add('active')"><i class="fas fa-sign-in-alt"></i> লগইন করুন</a>
+    </div>
+  </div>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text" id="heroText">
+        <div class="hero-badge animate-in">
+          <span class="badge-dot"></span>
+          <span>বাংলাদেশের #১ আর্কিটেকচার লার্নিং প্ল্যাটফর্ম</span>
+        </div>
+        <h1 class="hero-title animate-in delay-1">
+          <span class="title-line">কাজ শিখুন,</span>
+          <span class="title-line gradient-text">স্বপ্ন পূরণ করুন</span>
+          <span class="title-line">সফল ফ্রিল্যান্সার হন</span>
+        </h1>
+        <p class="hero-desc animate-in delay-2">
+          আর্কিটেকচার সফটওয়্যার থেকে শুরু করে আন্তর্জাতিক ফ্রিল্যান্সিং পর্যন্ত — FAB Academy আপনার সাফল্যের পথ তৈরি করে। <strong>১২,০০০+</strong> শিক্ষার্থী ইতিমধ্যে সফল।
+        </p>
+        <div class="hero-cta animate-in delay-3">
+          <a href="courses.html" class="btn btn-primary" id="heroCtaBtn">
+            <span>কোর্স দেখুন</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="course-mentorship.html" class="btn btn-ghost">
+            <i class="fas fa-play-circle"></i>
+            <span>মেন্টরশিপ প্রোগ্রাম</span>
+          </a>
+        </div>
+
+        <!-- Success Income Ticker -->
+        <div class="income-ticker animate-in delay-4">
+          <span class="ticker-label"><i class="fas fa-fire"></i> শিক্ষার্থীদের সাফল্য:</span>
+          <div class="ticker-wrap">
+            <div class="ticker-content" id="ticker">
+              <span>আর্কিটেকচারাল ড্রাফটিং করে $13,000 ইনকাম 🏆</span>
+              <span>Interior Designer থেকে সফল ফ্রিল্যান্সার — $11,000 🚀</span>
+              <span>BSc Engineer থেকে সফল ফ্রিল্যান্সার — Tarikul Islam ⭐</span>
+              <span>Fiverr-এ Level One Seller — Sharia Nishad 💫</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual animate-in delay-2" id="heroVisual">
+        <div class="hero-card-stack">
+          <div class="floating-card card-stat" id="card1">
+            <div class="card-icon"><i class="fas fa-users"></i></div>
+            <div class="card-info">
+              <span class="card-num" data-target="12000">0</span><span>+</span>
+              <span class="card-label">শিক্ষার্থী</span>
+            </div>
+          </div>
+          <div class="floating-card card-stat" id="card2">
+            <div class="card-icon"><i class="fas fa-play-circle"></i></div>
+            <div class="card-info">
+              <span class="card-num" data-target="10">0</span><span>+</span>
+              <span class="card-label">প্রিমিয়াম কোর্স</span>
+            </div>
+          </div>
+          <div class="floating-card card-stat" id="card3">
+            <div class="card-icon"><i class="fas fa-star"></i></div>
+            <div class="card-info">
+              <span class="card-num" data-target="5">0</span><span>.0</span>
+              <span class="card-label">গড় রেটিং</span>
+            </div>
+          </div>
+          <div class="floating-card card-stat" id="card4">
+            <div class="card-icon"><i class="fas fa-headset"></i></div>
+            <div class="card-info">
+              <span class="card-num-text">24/7</span>
+              <span class="card-label">সাপোর্ট</span>
+            </div>
+          </div>
+          <div class="hero-main-visual">
+            <div class="arch-blueprint">
+              <div class="blueprint-grid"></div>
+              <div class="blueprint-lines">
+                <div class="bp-line h"></div>
+                <div class="bp-line v"></div>
+                <div class="bp-circle"></div>
+                <div class="bp-square"></div>
+              </div>
+              <div class="software-badges">
+                <span class="sw-badge">Revit</span>
+                <span class="sw-badge">AutoCAD</span>
+                <span class="sw-badge">SketchUp</span>
+                <span class="sw-badge">3ds Max</span>
+                <span class="sw-badge">D5 Render</span>
+                <span class="sw-badge">Lumion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-arrow"></div>
+      <span>স্ক্রল করুন</span>
+    </div>
+  </section>
+
+  <!-- ============ STATS BAR ============ -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item">
+        <i class="fas fa-users stat-icon"></i>
+        <div>
+          <span class="stat-num counter" data-target="12000">0</span><span class="stat-suffix">+</span>
+          <p>শিক্ষার্থী</p>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <i class="fas fa-laptop-code stat-icon"></i>
+        <div>
+          <span class="stat-num counter" data-target="10">0</span><span class="stat-suffix">+</span>
+          <p>প্রিমিয়াম কোর্স</p>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <i class="fas fa-globe stat-icon"></i>
+        <div>
+          <span class="stat-num counter" data-target="5">0</span><span class="stat-suffix">+</span>
+          <p>গ্লোবাল সার্ভিস</p>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <i class="fas fa-star stat-icon"></i>
+        <div>
+          <span class="stat-num">5.0</span>
+          <p>গড় রেটিং</p>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <i class="fas fa-headset stat-icon"></i>
+        <div>
+          <span class="stat-num">24/7</span>
+          <p>সাপোর্ট</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COURSES SECTION ============ -->
+  <section class="courses-section" id="courses">
+    <div class="section-header">
+      <div class="section-tag">আমাদের কোর্সসমূহ</div>
+      <h2 class="section-title">প্রিমিয়াম <span class="gradient-text">আর্কিটেকচার কোর্স</span></h2>
+      <p class="section-desc">শিল্প-বিশেষজ্ঞদের দ্বারা ডিজাইন করা কোর্স, যা আপনাকে ক্যারিয়ারের জন্য প্রস্তুত করবে</p>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">সব কোর্স</button>
+        <button class="filter-btn" data-filter="software">সফটওয়্যার</button>
+        <button class="filter-btn" data-filter="design">ডিজাইন</button>
+        <button class="filter-btn" data-filter="freelancing">ফ্রিল্যান্সিং</button>
+        <button class="filter-btn" data-filter="free">ফ্রি</button>
+      </div>
+    </div>
+
+    <div class="courses-grid" id="coursesGrid">
+      <!-- Courses rendered by JS -->
+    </div>
+
+    <div class="courses-cta">
+      <a href="courses.html" class="btn btn-primary btn-large">
+        <span>সকল কোর্স দেখুন</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES SECTION ============ -->
+  <section class="features-section" id="features">
+    <div class="features-bg-blob"></div>
+    <div class="section-header">
+      <div class="section-tag">কেন FAB Academy?</div>
+      <h2 class="section-title">আমাদের <span class="gradient-text">বিশেষ সুবিধাসমূহ</span></h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card" data-aos="fade-up" data-delay="0">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>নিজের গতিতে শিখুন</h3>
+        <p>লাইভ ও রেকর্ডেড সেশন — আপনার সুবিধামতো সময়ে, নিজের গতিতে শেখার স্বাধীনতা।</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-delay="100">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>ক্যারিয়ার সাপোর্ট</h3>
+        <p>বিশেষজ্ঞ ক্যারিয়ার গাইডেন্স — আন্তর্জাতিক ফ্রিল্যান্সিং মার্কেটে ক্যারিয়ার গড়ুন।</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-delay="200">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>নেটওয়ার্কিং</h3>
+        <p>শিল্প পেশাদারদের সাথে সংযুক্ত হোন এবং গ্লোবাল নেটওয়ার্কিং সুযোগ পান।</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-delay="300">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>সার্টিফিকেট</h3>
+        <p>কোর্স সম্পন্ন করলে পাবেন যাচাইযোগ্য সার্টিফিকেট — আপনার রেজুমে শক্তিশালী করুন।</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-delay="400">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>আধুনিক কারিকুলাম</h3>
+        <p>শিল্প-চাহিদামুখী কারিকুলাম — সর্বশেষ প্রযুক্তি ও ট্রেন্ড অনুসরণ করে তৈরি।</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-delay="500">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">
+            <i class="fas fa-infinity"></i>
+          </div>
+          <div class="feature-icon-glow"></div>
+        </div>
+        <h3>লাইফটাইম অ্যাক্সেস</h3>
+        <p>একবার কিনুন, সারাজীবন শিখুন — কোনো এক্সপায়ারি নেই, যেকোনো সময় রিভিউ করুন।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOFTWARE MARQUEE ============ -->
+  <section class="software-section">
+    <div class="section-header">
+      <div class="section-tag">সফটওয়্যার</div>
+      <h2 class="section-title">আমরা যা <span class="gradient-text">শেখাই</span></h2>
+    </div>
+    <div class="marquee-container">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="sw-item"><i class="fas fa-drafting-compass"></i><span>Revit BIM</span></div>
+        <div class="sw-item"><i class="fas fa-pencil-ruler"></i><span>AutoCAD 2D/3D</span></div>
+        <div class="sw-item"><i class="fas fa-cube"></i><span>SketchUp</span></div>
+        <div class="sw-item"><i class="fas fa-boxes"></i><span>3ds Max</span></div>
+        <div class="sw-item"><i class="fas fa-layer-group"></i><span>D5 Render</span></div>
+        <div class="sw-item"><i class="fas fa-film"></i><span>Lumion</span></div>
+        <div class="sw-item"><i class="fas fa-paint-brush"></i><span>Photoshop</span></div>
+        <div class="sw-item"><i class="fas fa-sun"></i><span>V-Ray</span></div>
+        <div class="sw-item"><i class="fas fa-bolt"></i><span>Enscape</span></div>
+        <div class="sw-item"><i class="fas fa-building"></i><span>ETABS</span></div>
+        <div class="sw-item"><i class="fab fa-fiverr"></i><span>Fiverr</span></div>
+        <div class="sw-item"><i class="fas fa-laptop"></i><span>Upwork</span></div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="sw-item"><i class="fas fa-drafting-compass"></i><span>Revit BIM</span></div>
+        <div class="sw-item"><i class="fas fa-pencil-ruler"></i><span>AutoCAD 2D/3D</span></div>
+        <div class="sw-item"><i class="fas fa-cube"></i><span>SketchUp</span></div>
+        <div class="sw-item"><i class="fas fa-boxes"></i><span>3ds Max</span></div>
+        <div class="sw-item"><i class="fas fa-layer-group"></i><span>D5 Render</span></div>
+        <div class="sw-item"><i class="fas fa-film"></i><span>Lumion</span></div>
+        <div class="sw-item"><i class="fas fa-paint-brush"></i><span>Photoshop</span></div>
+        <div class="sw-item"><i class="fas fa-sun"></i><span>V-Ray</span></div>
+        <div class="sw-item"><i class="fas fa-bolt"></i><span>Enscape</span></div>
+        <div class="sw-item"><i class="fas fa-building"></i><span>ETABS</span></div>
+        <div class="sw-item"><i class="fab fa-fiverr"></i><span>Fiverr</span></div>
+        <div class="sw-item"><i class="fas fa-laptop"></i><span>Upwork</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO JOIN ============ -->
+  <section class="how-section" id="how">
+    <div class="section-header">
+      <div class="section-tag">শুরু করুন</div>
+      <h2 class="section-title">কিভাবে <span class="gradient-text">যোগ দেবেন?</span></h2>
+      <p class="section-desc">মাত্র ৩টি সহজ ধাপে আপনার যাত্রা শুরু করুন</p>
+    </div>
+    <div class="steps-container">
+      <div class="step-card">
+        <div class="step-number">০১</div>
+        <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+        <h3>রেজিস্ট্রেশন করুন</h3>
+        <p>FAB Academy-তে বিনামূল্যে একটি অ্যাকাউন্ট তৈরি করুন। মাত্র কয়েক সেকেন্ড লাগবে।</p>
+        <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      </div>
+      <div class="step-card">
+        <div class="step-number">০২</div>
+        <div class="step-icon"><i class="fas fa-search"></i></div>
+        <h3>কোর্স বেছে নিন</h3>
+        <p>আপনার পছন্দের কোর্স বেছে নিন এবং ডিসকাউন্ট মূল্যে এনরোল করুন।</p>
+        <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      </div>
+      <div class="step-card">
+        <div class="step-number">০৩</div>
+        <div class="step-icon"><i class="fas fa-rocket"></i></div>
+        <h3>শিখুন ও সফল হন</h3>
+        <p>লাইভ ক্লাস ও রেকর্ডেড ভিডিও দেখুন, প্র্যাকটিস করুন এবং সফল ফ্রিল্যান্সার হন।</p>
+      </div>
+    </div>
+    <div class="payment-info">
+      <div class="payment-card">
+        <i class="fas fa-credit-card"></i>
+        <span>Credit Card EMI সুবিধা</span>
+      </div>
+      <div class="payment-card">
+        <i class="fas fa-money-bill-wave"></i>
+        <span>ম্যানুয়াল কিস্তি সুবিধা</span>
+      </div>
+      <div class="payment-card">
+        <i class="fas fa-undo-alt"></i>
+        <span>২৪ ঘণ্টা রিফান্ড গ্যারান্টি</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="section-header">
+      <div class="section-tag">সাফল্যের গল্প</div>
+      <h2 class="section-title">আমাদের <span class="gradient-text">শিক্ষার্থীদের অভিজ্ঞতা</span></h2>
+    </div>
+
+    <div class="testimonials-slider" id="testimonialsSlider">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-income"><i class="fas fa-dollar-sign"></i> $13,000 ইনকাম</div>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"আর্কিটেকচারাল ড্রাফটিং শিখে Fiverr-এ মাত্র ৬ মাসে $13,000 ইনকাম করেছি। FAB Academy-র কোর্স ছাড়া এটা সম্ভব হতো না।"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Saiful Islam</strong>
+              <span>AutoCAD Drafting Expert, Fiverr Level 1 Seller</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-income"><i class="fas fa-dollar-sign"></i> $11,000 ইনকাম</div>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Interior Designer থেকে সফল ফ্রিল্যান্সার হয়েছি। FAB-এর গাইডেন্সে Upwork-এ $11,000 ইনকাম করেছি মাত্র ১ বছরে।"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Sharia Nishad</strong>
+              <span>Interior Designer & Fiverr Level 1 Seller</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-income"><i class="fas fa-trophy"></i> সফল ফ্রিল্যান্সার</div>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"BSc Engineering পাস করে ফ্রিল্যান্সিং শুরু করতে ভয় পাচ্ছিলাম। FAB Academy আমার আত্মবিশ্বাস তৈরি করেছে এবং আন্তর্জাতিক বাজারে প্রবেশ করতে সাহায্য করেছে।"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Tarikul Islam</strong>
+              <span>BSc Engineer → Successful Freelancer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-income"><i class="fas fa-star"></i> ৫/৫ রেটিং</div>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Revit BIM কোর্সটি অসাধারণ! ৪৮+ ঘণ্টার কন্টেন্ট এবং প্র্যাকটিক্যাল প্রজেক্ট দিয়ে শিখিয়েছে। এখন আমি আন্তর্জাতিক প্রজেক্টে কাজ করছি।"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>M. Rahman</strong>
+              <span>BIM Specialist, Revit Expert</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn prev" id="testimonialPrev"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn next" id="testimonialNext"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <div class="about-text">
+        <div class="section-tag">আমাদের সম্পর্কে</div>
+        <h2 class="section-title">FAB Academy — <span class="gradient-text">আমাদের পরিচয়</span></h2>
+        <p>Freelancer Architects of Bangladesh (FAB) একটি স্বনামধন্য প্রতিষ্ঠান যা আর্কিটেক্ট, সিভিল ইঞ্জিনিয়ার, ইন্টেরিয়র ডিজাইনার ও ফ্রিল্যান্সারদের জন্য বিশেষভাবে তৈরি। আমাদের লক্ষ্য বাংলাদেশের প্রতিভাবান পেশাদারদের বিশ্বমঞ্চে নিয়ে যাওয়া।</p>
+        <p>আমাদের বিশেষজ্ঞ ইন্সট্রাক্টর দল বাস্তব প্রজেক্ট অভিজ্ঞতার ভিত্তিতে কোর্স পরিচালনা করেন। ১২,০০০+ সফল শিক্ষার্থীর আস্থা অর্জন করেছে FAB Academy।</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><i class="fas fa-check-circle"></i><span>অভিজ্ঞ ইন্সট্রাক্টর দল</span></div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i><span>বাস্তব প্রজেক্ট ভিত্তিক শিক্ষা</span></div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i><span>আন্তর্জাতিক ফ্রিল্যান্সিং গাইডেন্স</span></div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i><span>সারাজীবন কমিউনিটি সাপোর্ট</span></div>
+        </div>
+        <a href="about.html" class="btn btn-primary">আরও জানুন <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="about-visual">
+        <div class="about-card-container">
+          <div class="about-location-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>ঢাকা ট্রেনিং সেন্টার</strong>
+              <span>KA-195/1, 9th Floor, খিলক্ষেত, ঢাকা-১২২৯</span>
+            </div>
+          </div>
+          <div class="about-location-card">
+            <i class="fas fa-building"></i>
+            <div>
+              <strong>কর্পোরেট অফিস</strong>
+              <span>আজিজ টাওয়ার, ব্রাহ্মণবাড়িয়া</span>
+            </div>
+          </div>
+          <div class="about-contact-card">
+            <div class="contact-item"><i class="fas fa-phone"></i><span>01647-843945</span></div>
+            <div class="contact-item"><i class="fas fa-phone"></i><span>01753-414081</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>edu@freelancerarchitectsbd.com</span></div>
+          </div>
+          <div class="about-logo-showcase">
+            <img src="Fab Logo.png" alt="FAB Academy Logo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA SECTION ============ -->
+  <section class="cta-section">
+    <div class="cta-bg-anim">
+      <div class="cta-particle" style="--i:1"></div>
+      <div class="cta-particle" style="--i:2"></div>
+      <div class="cta-particle" style="--i:3"></div>
+      <div class="cta-particle" style="--i:4"></div>
+      <div class="cta-particle" style="--i:5"></div>
+    </div>
+    <div class="cta-content">
+      <h2>আজই শুরু করুন আপনার <span class="gradient-text">সাফল্যের যাত্রা</span></h2>
+      <p>১২,০০০+ শিক্ষার্থীর সাথে যোগ দিন এবং আপনার ক্যারিয়ার পরিবর্তন করুন</p>
+      <div class="cta-buttons">
+        <a href="courses.html" class="btn btn-primary btn-xl">
+          <i class="fas fa-graduation-cap"></i>
+          <span>কোর্সে এনরোল করুন</span>
+        </a>
+        <a href="https://wa.me/8801647843945" target="_blank" class="btn btn-whatsapp btn-xl">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsApp-এ যোগাযোগ</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="Fab Logo.png" alt="FAB Logo" />
+          <div>
+            <strong>FAB Academy</strong>
+            <span>Freelancer Architects of Bangladesh</span>
+          </div>
+        </div>
+        <p class="footer-tagline">কাজ শিখা থেকে শুরু করে সফল ফ্রিল্যান্সার — FAB Academy আপনার পথপ্রদর্শক।</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/freelancerarchtsbd/" target="_blank" aria-label="Facebook" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@fab_academy/videos" target="_blank" aria-label="YouTube" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.linkedin.com/company/freelancer-architects-of-bangladesh/" target="_blank" aria-label="LinkedIn" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://t.me/+yGIZ0se1q_o4Y2M1" target="_blank" aria-label="Telegram" class="social-btn"><i class="fab fa-telegram-plane"></i></a>
+          <a href="https://play.google.com/store/apps/details?id=com.almasum.learners" target="_blank" class="social-btn"><i class="fab fa-google-play"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>কোর্সসমূহ</h4>
+        <ul>
+          <li><a href="course-revit.html">Mastering Revit BIM</a></li>
+          <li><a href="course-autocad.html">AutoCAD 2D & 3D</a></li>
+          <li><a href="course-sketchup.html">SketchUp 3D Modeling</a></li>
+          <li><a href="course-3dsmax.html">3ds Max & V-Ray</a></li>
+          <li><a href="course-d5render.html">D5 Render</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>সহায়তা</h4>
+        <ul>
+          <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+          <li><a href="faq.html">প্রশ্নোত্তর (FAQ)</a></li>
+          <li><a href="contact.html">যোগাযোগ করুন</a></li>
+          <li><a href="certificate.html">সার্টিফিকেট যাচাই</a></li>
+          <li><a href="memberships.html">মেম্বারশিপ প্ল্যান</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>নীতিমালা</h4>
+        <ul>
+          <li><a href="terms.html">ব্যবহারের শর্তাবলী</a></li>
+          <li><a href="privacy.html">গোপনীয়তা নীতি</a></li>
+          <li><a href="refund.html">রিফান্ড নীতি</a></li>
+        </ul>
+        <h4 style="margin-top:2rem;">যোগাযোগ</h4>
+        <ul>
+          <li><i class="fas fa-phone" style="color:var(--primary);margin-right:8px"></i>01647-843945</li>
+          <li><i class="fas fa-phone" style="color:var(--primary);margin-right:8px"></i>01753-414081</li>
+          <li><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i>edu@freelancerarchitectsbd.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Freelancer Architects of Bangladesh (FAB Academy). All Rights Reserved.</p>
+      <p>Designed with <i class="fas fa-heart" style="color:#e74c3c"></i> for Architects of Bangladesh</p>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOATING BTN ============ -->
+  <a href="https://wa.me/8801647843945" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp Support">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">WhatsApp সাপোর্ট</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Login Modal Placeholder -->
+  <div class="modal-overlay" id="loginModal" onclick="if(event.target===this)this.classList.remove('active')">
+    <div class="modal-content">
+      <button class="modal-close" onclick="document.getElementById('loginModal').classList.remove('active')"><i class="fas fa-times"></i></button>
+      <h3>FAB Academy-তে লগইন করুন</h3>
+      <p>সম্পূর্ণ লগইন ফিচারের জন্য অফিশিয়াল প্ল্যাটফর্মে যান</p>
+      <a href="https://edu.freelancerarchitectsbd.com/" target="_blank" class="btn btn-primary btn-full">অফিশিয়াল সাইটে যান <i class="fas fa-external-link-alt"></i></a>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
