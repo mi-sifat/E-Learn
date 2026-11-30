@@ -546,10 +546,15 @@ export const api = {
       reader.onerror = () => reject(new Error('Failed to read image file.'));
       reader.readAsDataURL(file);
     });
-    return request<{ success: boolean; url: string; message?: string }>('/admin/upload', {
+    const res = await request<{ success: boolean; url: string; message?: string }>('/admin/upload', {
       method: 'POST',
       body: JSON.stringify({ filename: file.name, mimeType: file.type, dataBase64 }),
     });
+    const apiBase = import.meta.env.VITE_API_BASE_URL;
+    if (res.success && res.url && res.url.startsWith('/') && apiBase) {
+      res.url = `${apiBase.replace(/\/+$/, '')}${res.url}`;
+    }
+    return res;
   },
 
   approveOrRejectCourse: (courseId: string, action: 'approve' | 'reject', reason?: string) =>
