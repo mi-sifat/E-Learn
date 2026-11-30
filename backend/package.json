@@ -1,0 +1,20 @@
+{
+  "name": "elearn-backend",
+  "version": "1.0.0",
+  "description": "eLearn Platform Backend Server and Management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "elearn",
+    "lms",
+    "backend"
+  ],
+  "author": "eLearn Team",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "google-auth-library": "^11.3.4"
+  }
+}

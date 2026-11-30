@@ -1,0 +1,45 @@
+# ============================================
+# SECRETS — NEVER commit these
+# ============================================
+backend/.env
+.env
+.env.local
+.env.*.local
+
+# ============================================
+# DATABASE FILES — contain user passwords/data
+# ============================================
+backend/data/
+backend/data_backup_pre_redesign/
+backend/backups/
+
+# ============================================
+# UPLOADED FILES — user content
+# ============================================
+public/uploads/
+
+# ============================================
+# BUILD ARTIFACTS
+# ============================================
+dist/
+dist-ssr/
+
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+backend/node_modules/
+
+# ============================================
+# BACKUPS & LOGS
+# ============================================
+backend/backups/
+*.log
+npm-debug.log*
+
+# ============================================
+# OS / EDITOR
+# ============================================
+.DS_Store
+Thumbs.db
+.vscode/settings.json
