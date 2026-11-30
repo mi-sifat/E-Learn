@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cat-graphic-design",
+    "name": "Graphic Design",
+    "slug": "graphic-design",
+    "description": "Master Adobe Photoshop, image manipulation, product retouching, and marketing creatives.",
+    "icon": "fas fa-palette",
+    "image_url": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 1,
+    "course_count": 1
+  },
+  {
+    "id": "cat-video-editing",
+    "name": "Video Editing",
+    "slug": "video-editing",
+    "description": "Viral short-form and long-form video editing using CapCut PC/Mobile and Adobe Premiere Pro.",
+    "icon": "fas fa-film",
+    "image_url": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 2,
+    "course_count": 2
+  },
+  {
+    "id": "cat-motion-graphics",
+    "name": "Motion Graphics & VFX",
+    "slug": "motion-graphics",
+    "description": "Cinematic visual effects, kinetic typography, logo reveals, and motion design in After Effects.",
+    "icon": "fas fa-magic",
+    "image_url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 3,
+    "course_count": 1
+  },
+  {
+    "id": "cat-ai-prompt",
+    "name": "AI & Automation",
+    "slug": "ai-prompt",
+    "description": "Prompt engineering for ChatGPT, Midjourney, Claude, and workflow automation with AI tools.",
+    "icon": "fas fa-robot",
+    "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 4,
+    "course_count": 1
+  },
+  {
+    "id": "cat-ai-software",
+    "name": "AI & Software Development",
+    "slug": "ai-software",
+    "description": "Full-stack software engineering, autonomous agents, RAG, and AI web applications.",
+    "icon": "fas fa-code",
+    "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 5,
+    "course_count": 1
+  },
+  {
+    "id": "cat-architecture",
+    "name": "Architecture & BIM",
+    "slug": "architecture",
+    "description": "Revit BIM modeling, construction drawings, documentation, and architectural workflows.",
+    "icon": "fas fa-drafting-compass",
+    "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&auto=format&fit=crop&q=80",
+    "is_visible": true,
+    "order": 6,
+    "course_count": 1
+  }
+]

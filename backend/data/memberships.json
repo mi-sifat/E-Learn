@@ -1,0 +1,55 @@
+[
+  {
+    "id": "plan-starter",
+    "name": "Starter Tier",
+    "description": "Explore fundamental creative editing and AI prompt tutorials with free preview lessons.",
+    "monthly_price": 0,
+    "yearly_price": 0,
+    "duration_days": 3650,
+    "benefits": [
+      "Access to free preview lessons across published courses",
+      "Sample LUTs, presets & prompt cheatsheets",
+      "Standard video playback quality"
+    ],
+    "course_access": "preview_only",
+    "is_popular": false,
+    "is_active": true,
+    "order": 1
+  },
+  {
+    "id": "plan-pro",
+    "name": "Pro Creator & AI",
+    "description": "Full access to all published creative, video editing, and AI courses.",
+    "monthly_price": 2499,
+    "yearly_price": 19999,
+    "duration_days": 30,
+    "benefits": [
+      "Complete access to all published courses",
+      "All LUTs packs, MOGRT templates & prompt libraries",
+      "Official verifiable digital completion certificates",
+      "Priority instructor assistance"
+    ],
+    "course_access": "all_courses",
+    "is_popular": true,
+    "is_active": true,
+    "order": 2
+  },
+  {
+    "id": "plan-elite",
+    "name": "Elite Studio",
+    "description": "Comprehensive 1-on-1 portfolio review, freelance coaching, and all-course access.",
+    "monthly_price": 4999,
+    "yearly_price": 39999,
+    "duration_days": 365,
+    "benefits": [
+      "Everything in Pro Creator & AI Tier",
+      "1-on-1 Portfolio & AI App review by Lead Mentors",
+      "Upwork & Fiverr freelance profile optimization",
+      "Dedicated priority support channel"
+    ],
+    "course_access": "all_courses",
+    "is_popular": false,
+    "is_active": true,
+    "order": 3
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "hero": {
+    "tagline": "শিখুন ইন্ডাস্ট্রি-স্ট্যান্ডার্ড স্কিল ও সফটওয়্যার"
+  },
+  "branding": {
+    "site_name": "E_Learn",
+    "tagline": "Professional Online Learning Platform",
+    "logo_url": "/assets/images/elearn-logo.png",
+    "support_email": "support@elearnbd.com",
+    "primary_phone": "01700-000000",
+    "secondary_phone": "01800-000000",
+    "facebook_url": "https://facebook.com/elearnbd",
+    "youtube_url": "https://youtube.com/@elearnbd",
+    "linkedin_url": "https://linkedin.com/company/elearnbd"
+  },
+  "about": {
+    "heading": "Empowering Tomorrow's Creators & Engineers",
+    "story": "E_Learn was founded with a mission to bridge the gap between theoretical education and real-world creative and technical industries in Bangladesh.",
+    "mission": "Deliver world-class, project-oriented courses taught by industry veterans with continuous mentor support."
+  },
+  "faq": [
+    {
+      "q": "কোর্সে কীভাবে ভর্তি হব এবং পেমেন্ট করব?",
+      "a": "কোর্সের বিস্তারিত পেজে গিয়ে 'কোর্সটিতে ভর্তি হোন' বাটনে ক্লিক করে bKash বা Nagad-এ Send Money করে Transaction ID সাবমিট করুন। এডমিন ভেরিফাই করলে ক্লাস আনলক হবে।"
+    },
+    {
+      "q": "ক্লাসগুলো কি লাইভ হবে নাকি রেকর্ডেড?",
+      "a": "কোর্সগুলোতে হাই-ডেফিনিশন রেকর্ডেড ক্লাস, হ্যান্ডস-অন প্রজেক্ট ফাইল এবং ডেডিকেটেড সাপোর্ট সেশন অন্তর্ভুক্ত রয়েছে।"
+    },
+    {
+      "q": "কোর্স শেষে কি সার্টিফিকেট পাওয়া যাবে?",
+      "a": "হ্যাঁ, প্রতিটি কোর্সের সকল ক্লাস সম্পন্ন করার পর আপনি একটি ভেরিফায়েড ডিজিটাল সার্টিফিকেট পাবেন যা অনলাইনে যাচাই করা যায়।"
+    }
+  ],
+  "policies": {
+    "terms": "E_Learn প্ল্যাটফর্ম ব্যবহারের সাধারণ শর্তাবলী ও নীতিমালা। কোর্স সামগ্রী ব্যক্তিগত ব্যবহারের জন্য লাইসেন্সকৃত।",
+    "privacy": "আমরা শিক্ষার্থীদের ব্যক্তিগত গোপনীয়তা রক্ষা করতে প্রতিশ্রুতিবদ্ধ। আপনার তথ্য সম্পূর্ণ সুরক্ষিত রাখা হয়।",
+    "refund": "কোর্স ক্রয়ের ৪৮ ঘণ্টার মধ্যে এবং ৩টির কম ক্লাস সম্পন্ন করে থাকলে শর্তসাপেক্ষে রিফান্ড পলিসি প্রযোজ্য।"
+  },
+  "banners": [
+    {
+      "id": "banner-1",
+      "title": "Master Creative Design, Video Editing & AI Engineering",
+      "subtitle": "Learn practical production workflows in Photoshop, CapCut, Premiere Pro, After Effects, and AI Software Development directly from industry mentors.",
+      "primary_cta_text": "Explore Courses",
+      "primary_cta_url": "/courses",
+      "secondary_cta_text": "Membership Plans",
+      "secondary_cta_url": "/memberships",
+      "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600&auto=format&fit=crop&q=80",
+      "order": 1,
+      "is_active": true
+    },
+    {
+      "id": "banner-2",
+      "title": "Build Real-World AI Software & Prompt Workflows",
+      "subtitle": "Go beyond basic prompting—design production-grade AI applications, automations, and freelance-ready digital products.",
+      "primary_cta_text": "Browse AI Courses",
+      "primary_cta_url": "/courses?category=ai",
+      "secondary_cta_text": "Verify Certificate",
+      "secondary_cta_url": "/certificate",
+      "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600&auto=format&fit=crop&q=80",
+      "order": 2,
+      "is_active": true
+    },
+    {
+      "id": "banner-3",
+      "title": "Structured Modules, Free Previews & Verified Certificates",
+      "subtitle": "Preview introductory lessons for free, track your progress across devices, and earn verifiable digital credentials.",
+      "primary_cta_text": "Get Started Free",
+      "primary_cta_url": "/register",
+      "secondary_cta_text": "About E_Learn",
+      "secondary_cta_url": "/about",
+      "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&auto=format&fit=crop&q=80",
+      "order": 3,
+      "is_active": true
+    }
+  ],
+  "highlights": [
+    {
+      "id": "hl-1",
+      "title": "Project-Based Practical Training",
+      "description": "Every course includes downloadable project files, LUTs packs, editing presets, prompt libraries, and code boilerplates.",
+      "icon": "Layers",
+      "order": 1,
+      "is_active": true
+    },
+    {
+      "id": "hl-2",
+      "title": "Experienced Industry Mentors",
+      "description": "Learn directly from practicing designers, video editors, BIM specialists, and AI engineers with real production experience.",
+      "icon": "Users",
+      "order": 2,
+      "is_active": true
+    },
+    {
+      "id": "hl-3",
+      "title": "Verifiable Digital Certificates",
+      "description": "Earn authentic, database-verified digital credentials upon completing 100% of your course modules.",
+      "icon": "Award",
+      "order": 3,
+      "is_active": true
+    }
+  ],
+  "featured_course_ids": [
+    "course-photoshop",
+    "course-capcut",
+    "course-premiere",
+    "course-aftereffects",
+    "course-ai-prompt",
+    "course-ai-software"
+  ],
+  "featured_instructor_ids": [
+    "usr-instructor-1"
+  ],
+  "visible_stats": [
+    "totalStudents",
+    "publishedCourses",
+    "activeInstructors",
+    "activeEnrollments"
+  ],
+  "seo": {
+    "meta_title": "E_Learn — Master Creative Design, Video Editing & AI Engineering",
+    "meta_description": "Professional online learning platform and course marketplace for creative design, video editing, BIM/CAD, and AI engineering."
+  },
+  "footer": {
+    "description": "Empowering creative designers, video editors, BIM specialists, and future AI engineers with practical, project-based online education.",
+    "copyright_text": "© 2026 E_Learn Platform. All Rights Reserved.",
+    "address": "Dhaka, Bangladesh"
+  }
+}

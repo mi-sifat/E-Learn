@@ -9,7 +9,13 @@ backend/.env
 # ============================================
 # DATABASE FILES — contain user passwords/data
 # ============================================
-backend/data/
+backend/data/*
+!backend/data/categories.json
+!backend/data/courses.json
+!backend/data/memberships.json
+!backend/data/cms_content.json
+!backend/data/settings.json
+!backend/data/reviews.json
 backend/data_backup_pre_redesign/
 backend/backups/
 

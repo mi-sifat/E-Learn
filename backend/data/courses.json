@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "course-photoshop",
+    "slug": "course-photoshop",
+    "title": "Adobe Photoshop Masterclass: Photo Editing & Graphic Design",
+    "category": "Graphic Design",
+    "badge": "সেরা কোর্স",
+    "badgeText": "Bestseller",
+    "regular_price": 5000,
+    "discount_price": 2500,
+    "duration": "২.৫ মাস (৩০+ লাইভ ক্লাস)",
+    "lessons_count": 9,
+    "thumbnail": "/uploads/1796035358651-Working.png",
+    "description": "ফটোশপে প্রফেশনাল ফটো রিটাচিং, কালার কারেকশন, সোশ্যাল মিডিয়া থাম্বনেইল, প্রোডাক্ট ম্যানিপুলেশন এবং ক্রিয়েটিভ ব্যানার ডিজাইন শিখুন প্রজেক্টভিত্তিক হ্যান্ডস-অন ক্লাসের মাধ্যমে।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "Photoshop Premium Brush & LUTs Pack 2026",
+        "type": "ZIP",
+        "size": "380 MB",
+        "url": null
+      },
+      {
+        "title": "High-Resolution Studio Stock Photo Assets",
+        "type": "ZIP",
+        "size": "520 MB",
+        "url": null
+      },
+      {
+        "title": "Commercial Social Media Banner PSD Templates",
+        "type": "PSD",
+        "size": "150 MB",
+        "url": null
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Introduction to Photoshop Workspace, Tools & Layers",
+        "duration": "35:00",
+        "is_free_preview": true,
+        "video_url": null,
+        "is_locked": false
+      },
+      {
+        "id": 2,
+        "title": "Mastering Layer Masks, Clipping Masks & Blending Modes",
+        "duration": "42:15",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 3,
+        "title": "Professional Skin Retouching & Frequency Separation",
+        "duration": "50:00",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 4,
+        "title": "Pen Tool Mastery & Complex Subject Isolation",
+        "duration": "38:40",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 5,
+        "title": "Color Grading with Curves, LUTs & Camera Raw Filter",
+        "duration": "45:30",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 6,
+        "title": "High-CTR YouTube Thumbnail & Typography Design",
+        "duration": "48:10",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 7,
+        "title": "eCommerce Product Shadow & Reflection Manipulation",
+        "duration": "44:00",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 8,
+        "title": "Social Media Promotional Ads & Creative Composition",
+        "duration": "52:20",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      },
+      {
+        "id": 9,
+        "title": "Client Delivery Workflow, Color Profiles & Portfolio Building",
+        "duration": "40:00",
+        "is_free_preview": false,
+        "video_url": null,
+        "is_locked": true
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "Introduction to Photoshop Workspace, Tools & Layers",
+            "duration": "35:00",
+            "is_free_preview": true,
+            "video_url": null,
+            "is_locked": false
+          },
+          {
+            "id": 2,
+            "title": "Mastering Layer Masks, Clipping Masks & Blending Modes",
+            "duration": "42:15",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 3,
+            "title": "Professional Skin Retouching & Frequency Separation",
+            "duration": "50:00",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 4,
+            "title": "Pen Tool Mastery & Complex Subject Isolation",
+            "duration": "38:40",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 5,
+            "title": "Color Grading with Curves, LUTs & Camera Raw Filter",
+            "duration": "45:30",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 6,
+            "title": "High-CTR YouTube Thumbnail & Typography Design",
+            "duration": "48:10",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 7,
+            "title": "eCommerce Product Shadow & Reflection Manipulation",
+            "duration": "44:00",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 8,
+            "title": "Social Media Promotional Ads & Creative Composition",
+            "duration": "52:20",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          },
+          {
+            "id": 9,
+            "title": "Client Delivery Workflow, Color Profiles & Portfolio Building",
+            "duration": "40:00",
+            "is_free_preview": false,
+            "video_url": null,
+            "is_locked": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved",
+    "students": 5,
+    "gallery_images": [
+      "/uploads/1796035378768-Professional-profile-.png"
+    ]
+  },
+  {
+    "id": "course-capcut",
+    "slug": "course-capcut",
+    "title": "CapCut Video Editing: Mobile & PC Complete Mastery",
+    "category": "Video Editing",
+    "badge": "ট্রেন্ডিং",
+    "badgeText": "Trending",
+    "regular_price": 4000,
+    "discount_price": 1999,
+    "duration": "১.৫ মাস (২০+ ক্লাস)",
+    "lessons_count": 8,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "মোবাইল ও পিসিতে ক্যাপকাট দিয়ে ভাইরাল রিলস, শর্টস, টিকটক ও ইউটিউব ভিডিও এডিটিং, ট্রেন্ডিং ট্রানজিশন, সাউন্ড এফেক্টস, কি-ফ্রেম এবং ক্যাপশন অ্যানিমেশন।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "1000+ Trending SFX & Sound Effects Library",
+        "type": "ZIP",
+        "size": "280 MB",
+        "url": "https://drive.google.com/sample-sfx"
+      },
+      {
+        "title": "CapCut Viral Motion Presets & Overlays",
+        "type": "ZIP",
+        "size": "190 MB",
+        "url": "https://drive.google.com/sample-presets"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "CapCut Mobile & PC Interface & Project Setup",
+        "duration": "28:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Fast Timeline Trimming, Beats Matching & B-Roll Sync",
+        "duration": "35:10",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Trending Zoom-In, Whip & Smooth Speed Ramp Transitions",
+        "duration": "42:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Animated Auto-Captions, Kinetic Text & Bengali Fonts",
+        "duration": "39:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": 5,
+        "title": "Green Screen, Chroma Key & Background Replacement",
+        "duration": "33:15",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      },
+      {
+        "id": 6,
+        "title": "Keyframe Animations & Picture-in-Picture (PIP) Tricks",
+        "duration": "45:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4"
+      },
+      {
+        "id": 7,
+        "title": "Sound Design, Whooshes, Pops & Audio Balancing",
+        "duration": "36:40",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+      },
+      {
+        "id": 8,
+        "title": "Exporting for YouTube Shorts, Reels & TikTok without Quality Loss",
+        "duration": "30:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "CapCut Mobile & PC Interface & Project Setup",
+            "duration": "28:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          },
+          {
+            "id": 2,
+            "title": "Fast Timeline Trimming, Beats Matching & B-Roll Sync",
+            "duration": "35:10",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 3,
+            "title": "Trending Zoom-In, Whip & Smooth Speed Ramp Transitions",
+            "duration": "42:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 4,
+            "title": "Animated Auto-Captions, Kinetic Text & Bengali Fonts",
+            "duration": "39:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 5,
+            "title": "Green Screen, Chroma Key & Background Replacement",
+            "duration": "33:15",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 6,
+            "title": "Keyframe Animations & Picture-in-Picture (PIP) Tricks",
+            "duration": "45:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 7,
+            "title": "Sound Design, Whooshes, Pops & Audio Balancing",
+            "duration": "36:40",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 8,
+            "title": "Exporting for YouTube Shorts, Reels & TikTok without Quality Loss",
+            "duration": "30:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  },
+  {
+    "id": "course-premiere",
+    "slug": "course-premiere",
+    "title": "Adobe Premiere Pro: Professional Video Editing & Color Grading",
+    "category": "Video Editing",
+    "badge": "পপুলার",
+    "badgeText": "Popular",
+    "regular_price": 6000,
+    "discount_price": 3200,
+    "duration": "৩ মাস (৩৬+ ক্লাস)",
+    "lessons_count": 8,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "ইউটিউব ভিডিও, সিনেমাটিক ব্লগ, প্রফেশনাল কালার গ্রেডিং (Lumetri Color), অডিও মাস্টারিং এবং অ্যাডভান্সড টাইমলাইন ওয়ার্কফ্লো শিখুন ইন্ডাস্ট্রি স্ট্যান্ডার্ড লেভেলে।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "Cinematic Film LUTs & Color Grading Presets",
+        "type": "CUBE",
+        "size": "95 MB",
+        "url": "https://drive.google.com/sample-luts"
+      },
+      {
+        "title": "Premiere Pro Essential Motion Graphics (.mogrt) Pack",
+        "type": "ZIP",
+        "size": "340 MB",
+        "url": "https://drive.google.com/sample-mogrt"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Premiere Pro Industry Setup, Ingest & File Organization",
+        "duration": "40:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Advanced Cutting Techniques: J-Cuts, L-Cuts & Match Cuts",
+        "duration": "46:20",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Multi-Camera Editing & Audio Synchronization",
+        "duration": "44:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lumetri Color: Scopes, White Balance, Curves & Color Matching",
+        "duration": "55:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": 5,
+        "title": "Essential Graphics: Lower Thirds & Animated Title Cards",
+        "duration": "41:10",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      },
+      {
+        "id": 6,
+        "title": "Audio Repair with DeNoise, Compression & EQ Master",
+        "duration": "38:50",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4"
+      },
+      {
+        "id": 7,
+        "title": "Dynamic Link with After Effects for Motion Graphics",
+        "duration": "50:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+      },
+      {
+        "id": 8,
+        "title": "Media Encoder Batch Rendering & Commercial Master Formats",
+        "duration": "34:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "Premiere Pro Industry Setup, Ingest & File Organization",
+            "duration": "40:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          },
+          {
+            "id": 2,
+            "title": "Advanced Cutting Techniques: J-Cuts, L-Cuts & Match Cuts",
+            "duration": "46:20",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 3,
+            "title": "Multi-Camera Editing & Audio Synchronization",
+            "duration": "44:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 4,
+            "title": "Lumetri Color: Scopes, White Balance, Curves & Color Matching",
+            "duration": "55:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 5,
+            "title": "Essential Graphics: Lower Thirds & Animated Title Cards",
+            "duration": "41:10",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 6,
+            "title": "Audio Repair with DeNoise, Compression & EQ Master",
+            "duration": "38:50",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 7,
+            "title": "Dynamic Link with After Effects for Motion Graphics",
+            "duration": "50:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 8,
+            "title": "Media Encoder Batch Rendering & Commercial Master Formats",
+            "duration": "34:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  },
+  {
+    "id": "course-aftereffects",
+    "slug": "course-aftereffects",
+    "title": "Adobe After Effects: Motion Graphics & VFX Mastery",
+    "category": "Motion Graphics",
+    "badge": "অ্যাডভান্সড",
+    "badgeText": "Advanced",
+    "regular_price": 6500,
+    "discount_price": 3500,
+    "duration": "৩ মাস (৩২+ ক্লাস)",
+    "lessons_count": 8,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "মোশন পোস্টার, ২ডি ও ৩ডি লোগো অ্যানিমেশন, সিনেমাটিক টাইটেল কার্ড, ভিজ্যুয়াল এফেক্টস (VFX) এবং ট্রেন্ডিং মোশন গ্রাফিক্স তৈরির এ টু জেড সম্পূর্ণ গাইড।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "After Effects Project Templates & Particle Overlays",
+        "type": "AEP",
+        "size": "450 MB",
+        "url": "https://drive.google.com/sample-aep"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "After Effects Fundamentals: Keyframing & Graph Editor",
+        "duration": "45:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Shape Layers, Stroke Animations & Vector Morphing",
+        "duration": "50:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Kinetic Typography & Social Media Text Animation",
+        "duration": "42:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        "id": 4,
+        "title": "3D Layers, Camera Animation & Parallax Depth",
+        "duration": "52:10",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": 5,
+        "title": "Mocha Motion Tracking & Screen Replacement VFX",
+        "duration": "48:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      },
+      {
+        "id": 6,
+        "title": "Rotoscoping, Keylight 1.2 & Green Screen Compositing",
+        "duration": "47:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4"
+      },
+      {
+        "id": 7,
+        "title": "Particle Effects, Glows, Light Leaks & Transitions",
+        "duration": "51:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+      },
+      {
+        "id": 8,
+        "title": "Transparent Video Exporting (Alpha Channel) & Web Delivery",
+        "duration": "35:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "After Effects Fundamentals: Keyframing & Graph Editor",
+            "duration": "45:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          },
+          {
+            "id": 2,
+            "title": "Shape Layers, Stroke Animations & Vector Morphing",
+            "duration": "50:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 3,
+            "title": "Kinetic Typography & Social Media Text Animation",
+            "duration": "42:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 4,
+            "title": "3D Layers, Camera Animation & Parallax Depth",
+            "duration": "52:10",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 5,
+            "title": "Mocha Motion Tracking & Screen Replacement VFX",
+            "duration": "48:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 6,
+            "title": "Rotoscoping, Keylight 1.2 & Green Screen Compositing",
+            "duration": "47:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 7,
+            "title": "Particle Effects, Glows, Light Leaks & Transitions",
+            "duration": "51:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 8,
+            "title": "Transparent Video Exporting (Alpha Channel) & Web Delivery",
+            "duration": "35:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  },
+  {
+    "id": "course-ai-prompt",
+    "slug": "course-ai-prompt",
+    "title": "AI Prompt Engineering & Generative AI Mastery",
+    "category": "AI & Automation",
+    "badge": "নতুন কোর্স",
+    "badgeText": "New",
+    "regular_price": 5500,
+    "discount_price": 2800,
+    "duration": "২ মাস (২৪+ ক্লাস)",
+    "lessons_count": 8,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "ChatGPT, Claude, Midjourney ও Gemini-তে অ্যাডভান্সড প্রম্পট তৈরি করে কন্টেন্ট জেনারেশন, ইমেজ ক্রিয়েশন এবং ব্যবসা ও ফ্রিল্যান্সিং অটোমেশন।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "500+ Mega Prompt Vault (Copy & Paste for High ROI)",
+        "type": "PDF",
+        "size": "25 MB",
+        "url": "https://drive.google.com/sample-prompts"
+      },
+      {
+        "title": "Midjourney SREF Code & Photographic Styles Cheatsheet",
+        "type": "PDF",
+        "size": "45 MB",
+        "url": "https://drive.google.com/sample-sref"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "LLM Fundamentals: How AI Models Think & Tokens Work",
+        "duration": "38:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Role-Playing, Zero-Shot, Few-Shot & Chain-of-Thought Frameworks",
+        "duration": "48:15",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      },
+      {
+        "id": 3,
+        "title": "ChatGPT Custom GPTs, Claude Projects & System Instructions",
+        "duration": "52:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Midjourney v6.1: Photorealistic Portraits, Aspect Ratios & Inpainting",
+        "duration": "56:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": 5,
+        "title": "AI Image Upscaling, Vectorization & Graphic Asset Creation",
+        "duration": "41:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      },
+      {
+        "id": 6,
+        "title": "Workflow Automation with Zapier, Make & AI Integrations",
+        "duration": "49:40",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4"
+      },
+      {
+        "id": 7,
+        "title": "Building Custom AI Assistants for Lead Gen & Customer Support",
+        "duration": "44:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+      },
+      {
+        "id": 8,
+        "title": "Monetizing AI: Selling Prompt Packs, Services & Freelancing",
+        "duration": "42:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "LLM Fundamentals: How AI Models Think & Tokens Work",
+            "duration": "38:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          },
+          {
+            "id": 2,
+            "title": "Role-Playing, Zero-Shot, Few-Shot & Chain-of-Thought Frameworks",
+            "duration": "48:15",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 3,
+            "title": "ChatGPT Custom GPTs, Claude Projects & System Instructions",
+            "duration": "52:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 4,
+            "title": "Midjourney v6.1: Photorealistic Portraits, Aspect Ratios & Inpainting",
+            "duration": "56:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 5,
+            "title": "AI Image Upscaling, Vectorization & Graphic Asset Creation",
+            "duration": "41:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 6,
+            "title": "Workflow Automation with Zapier, Make & AI Integrations",
+            "duration": "49:40",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 7,
+            "title": "Building Custom AI Assistants for Lead Gen & Customer Support",
+            "duration": "44:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 8,
+            "title": "Monetizing AI: Selling Prompt Packs, Services & Freelancing",
+            "duration": "42:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  },
+  {
+    "id": "course-ai-software",
+    "slug": "course-ai-software",
+    "title": "Build AI Software & Autonomous Agents (No-Code & Python)",
+    "category": "AI & Software Development",
+    "badge": "ভবিষ্যৎ প্রযুক্তি",
+    "badgeText": "Cutting Edge",
+    "regular_price": 8000,
+    "discount_price": 4500,
+    "duration": "৩.৫ মাস (৪০+ ক্লাস)",
+    "lessons_count": 8,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "এআই দিয়ে ফুলস্ট্যাক ওয়েব অ্যাপ তৈরি, কাস্টম এআই চ্যাটবট, অটোনোমাস এআই এজেন্ট ও সফটওয়্যার বানিয়ে ফ্রিল্যান্সিং ও প্রডাক্ট ডেভেলপমেন্ট।",
+    "is_published": true,
+    "resources": [
+      {
+        "title": "Starter AI Agent Boilerplate (Python + Node.js)",
+        "type": "ZIP",
+        "size": "85 MB",
+        "url": "https://drive.google.com/sample-agent-code"
+      },
+      {
+        "title": "Cursor & Claude Production Coding Cheat Sheet",
+        "type": "PDF",
+        "size": "15 MB",
+        "url": "https://drive.google.com/sample-cursor-guide"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "AI-Powered Coding Setup: Cursor, Windsurf & Claude Code",
+        "duration": "42:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Rapid Full-Stack App Prototyping with React & FastAPI",
+        "duration": "54:30",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+      },
+      {
+        "id": 3,
+        "title": "OpenAI & Google Gemini API Integration with Streaming",
+        "duration": "48:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Vector Databases (Pinecone/ChromaDB) & RAG Knowledge Retrieval",
+        "duration": "58:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": 5,
+        "title": "Autonomous Agents Architecture using CrewAI & LangGraph",
+        "duration": "60:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      },
+      {
+        "id": 6,
+        "title": "Function Calling & Tool Execution for Automated Tasks",
+        "duration": "52:20",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4"
+      },
+      {
+        "id": 7,
+        "title": "User Authentication, Stripe/bKash Payment Integration for AI SaaS",
+        "duration": "55:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+      },
+      {
+        "id": 8,
+        "title": "Production Deployment on Vercel, Railway & Docker",
+        "duration": "45:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "AI-Powered Coding Setup: Cursor, Windsurf & Claude Code",
+            "duration": "42:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          },
+          {
+            "id": 2,
+            "title": "Rapid Full-Stack App Prototyping with React & FastAPI",
+            "duration": "54:30",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 3,
+            "title": "OpenAI & Google Gemini API Integration with Streaming",
+            "duration": "48:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 4,
+            "title": "Vector Databases (Pinecone/ChromaDB) & RAG Knowledge Retrieval",
+            "duration": "58:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 5,
+            "title": "Autonomous Agents Architecture using CrewAI & LangGraph",
+            "duration": "60:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 6,
+            "title": "Function Calling & Tool Execution for Automated Tasks",
+            "duration": "52:20",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 7,
+            "title": "User Authentication, Stripe/bKash Payment Integration for AI SaaS",
+            "duration": "55:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          },
+          {
+            "id": 8,
+            "title": "Production Deployment on Vercel, Railway & Docker",
+            "duration": "45:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+            "is_free_preview": false,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  },
+  {
+    "id": "course-revit",
+    "slug": "course-revit",
+    "title": "Mastering Revit: Complete BIM Solutions",
+    "category": "BIM & CAD",
+    "badge": "আর্কিটেকচার",
+    "badgeText": "Legacy",
+    "regular_price": 6000,
+    "discount_price": 3500,
+    "duration": "৩ মাস (৩৬+ লাইভ ক্লাস)",
+    "lessons_count": 9,
+    "thumbnail": "assets/images/elearn-logo.png",
+    "description": "আর্কিটেকচারাল 3D মডেলিং, কনস্ট্রাকশন ডকুমেন্টেশন, শিডিউলিং এবং পূর্ণাঙ্গ BIM ওয়ার্কফ্লো শিখুন।",
+    "is_published": false,
+    "resources": [
+      {
+        "title": "Revit Family Library",
+        "type": "ZIP",
+        "size": "450 MB",
+        "url": "https://drive.google.com/sample"
+      }
+    ],
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Getting Started with Revit BIM",
+        "duration": "35:00",
+        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      }
+    ],
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 01: Core Curriculum & Practical Workflows",
+        "description": "Structured step-by-step lessons and downloadable project resources.",
+        "order": 1,
+        "is_published": true,
+        "lessons": [
+          {
+            "id": 1,
+            "title": "Getting Started with Revit BIM",
+            "duration": "35:00",
+            "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+            "is_free_preview": true,
+            "is_published": true
+          }
+        ]
+      }
+    ],
+    "level": "Beginner to Advanced",
+    "language": "Bangla",
+    "access_duration": "Lifetime Access",
+    "objectives": [
+      "Master industry-standard tools and real-world production workflows",
+      "Build portfolio-ready practical projects from scratch",
+      "Download and customize commercial templates, presets, and resources",
+      "Earn a verifiable digital certificate upon 100% completion"
+    ],
+    "requirements": [
+      "A Windows or Mac computer (or mobile for mobile-compatible tracks)",
+      "Basic computer literacy and willingness to practice",
+      "Internet connection for streaming HD lessons and downloading assets"
+    ],
+    "course_faq": [
+      {
+        "q": "এই কোর্সটি কি একদম নতুনদের জন্য উপযুক্ত?",
+        "a": "হ্যাঁ, কোর্সটি একদম বেসিক থেকে শুরু করে অ্যাডভান্সড প্রজেক্ট পর্যন্ত ধাপে ধাপে সাজানো হয়েছে।"
+      },
+      {
+        "q": "কোর্সের অ্যাক্সেস কতদিন থাকবে?",
+        "a": "একবার ভর্তি হয়ে পেমেন্ট ভেরিফাইড হলে আপনি কোর্সটিতে লাইফটাইম অ্যাক্সেস পাবেন।"
+      }
+    ],
+    "approval_status": "approved"
+  }
+]

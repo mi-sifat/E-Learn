@@ -1,0 +1,39 @@
+[
+  {
+    "id": "rev-1",
+    "name": "মাহমুদুল হাসান",
+    "role": "Architect, Dhaka",
+    "rating": 5,
+    "course_id": "course-revit",
+    "course_title": "Mastering Revit BIM",
+    "comment": "Revit-এর কনসেপ্ট আগে খুব কঠিন মনে হতো। কিন্তু এই কোর্সের প্রজেক্ট ভিত্তিক ক্লাস করার পর এখন কনফিডেন্টলি অফিসে BIM মডেলিং করতে পারছি।",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+    "date": "২০২৬-১০-১৫",
+    "is_approved": true
+  },
+  {
+    "id": "rev-2",
+    "name": "তানভীর আহমেদ",
+    "role": "Freelance 3D Artist",
+    "rating": 5,
+    "course_id": "course-d5render",
+    "course_title": "D5 Render Real-Time",
+    "comment": "D5 Render-এর রিয়েল-টাইম ক্লাসগুলো চমৎকার ছিল। এখন ফাইভার থেকে পাওয়া এক্সটেরিয়র রেন্ডারিং প্রজেক্ট মাত্র ১ দিনেই ডেলিভারি দিতে পারি!",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&auto=format&fit=crop&q=80",
+    "date": "২০২৬-১০-২২",
+    "is_approved": true
+  },
+  {
+    "id": "rev-3",
+    "name": "সানজিদা আক্তার",
+    "role": "Interior Designer",
+    "rating": 5,
+    "course_id": "course-sketchup",
+    "course_title": "SketchUp 3D Mastery",
+    "comment": "কোর্স মেন্টর প্রতিটি ক্লাসের সমস্যা লাইভ সলভ করে দিয়েছেন। ক্লাসরুমের ভিডিও এবং রিসোর্স ফাইলগুলো অসাধারণ কাজে লেগেছে。",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+    "date": "২০২৬-১১-০১",
+    "is_approved": true
+  }
+]
+
